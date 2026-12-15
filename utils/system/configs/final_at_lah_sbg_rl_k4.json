@@ -1,0 +1,40 @@
+{
+  "algorithm_id": "AT-LAH-SBG-RL",
+  "version": "1.0.0-final-frozen",
+  "freeze_timestamp": "2026-12-03T10:41:30+08:00",
+  "locked_default_arm": "at_lah_sbg_rl_k4",
+  "checkpoints": {
+    "rl_policy_path": "reports/PI_AT_LAH_SBG_RL/models/at_lah_sbg_rl.pt",
+    "rl_policy_sha256": "f0ba8d04a10d39933f08075335d9df84f16833f26400e03c34d15d43652f89f0",
+    "sup_anchor_path": "reports/PI_ADAPTIVE_BACKUP_RL/models/lah_sbg_sup.pt",
+    "sup_anchor_sha256": "9fac451a570ae73eaae31bf0a5f2c5e58af9e12835b314cbe37621aba4c5c1ee"
+  },
+  "protocol_parameters": {
+    "k_budget": 4,
+    "deterministic": true,
+    "dt_physical_ms": 100.0,
+    "executor_budget_ms": 80.0,
+    "backup_dwell_steps": 10,
+    "min_adaptive_horizon_steps": 46,
+    "max_braking_cut_steps": 72,
+    "early_accept_margin_m": 0.012,
+    "max_consecutive_skips": 6,
+    "async_packet_stride_ticks": 2
+  },
+  "nonlearned_adaptive_skip_baseline": {
+    "name": "nonlearned_ada_skip_k4",
+    "engine": "Seq+Ret (identical verify_shifted_adaptive_retention + evaluate_sequential_adaptive_backups)",
+    "proposals": "NONLEARNED_FIXED_DESIGN[:4] (4 maximin-dispersed 6-D continuous backup templates)",
+    "skip_rule": "K_exec = 0 when can_sk and skip_streak < 4 and (slack_ms < 18.0 or (fail_streak >= 2 and unchanged_ticks >= 2))",
+    "adaptive_k_rule": "K_exec = 1 when slack_ms < 24.0; K_exec = 2 when fail_streak == 0; K_exec = 4 when fail_streak >= 1 and slack_ms >= 24.0"
+  },
+  "independent_test_protocol": {
+    "split": "test",
+    "num_layouts": 60,
+    "motifs": ["stepped", "staggered"],
+    "branches": ["absent", "depart", "short_return", "long_return"],
+    "delays_ms": [0, 50, 100, 150, 200, 250],
+    "primary_delay_ms": 100,
+    "zero_post_unseal_tuning": true
+  }
+}

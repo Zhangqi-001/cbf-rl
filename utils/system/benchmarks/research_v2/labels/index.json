@@ -1,0 +1,249 @@
+{
+  "manifest_sha256": "c852f938a576ec0f740d2dd96baeea79ee2080dd02196f4e98390eb284108886",
+  "splits": {
+    "train": {
+      "path": "train.json",
+      "sha256": "4dc186810b7587b914c11651377a037c7d84038b9bd930ae510a5d75fe4f37b4"
+    },
+    "development": {
+      "path": "development.json",
+      "sha256": "df2697dfeeeabb2490cd482c3d0481f495e238b50ba12144e4b1331a3ebb8a59"
+    },
+    "test": {
+      "path": "test.json",
+      "sha256": "64a61333fd3d68f741eb698811ecd32a66c76a135dccde19fd907420ca0fe4d1"
+    }
+  },
+  "provenance": {
+    "physics": {
+      "path": "reports/PI_STAGE2_DATASET/physical_v1/records.json",
+      "sha256": "624704f089018a9789beaf1913c14e2448259ab4fd1754b7531c7e35cfd31cc4"
+    },
+    "online": {
+      "path": "reports/PI_STAGE2_DATASET/online_train_v1/rows.json",
+      "sha256": "9a38ea3541cdde954efd641cf5bbdedd2f6be8b82b5e8e8f5feb3398f8509f6d"
+    },
+    "stage1": {
+      "path": "reports/PI_STAGE1_SOLVABILITY/corridor_window_wall_summary_v1/scenario_validation.json",
+      "sha256": "fbd27566f2642cb193d0cc345e8090617e8ee52663a193510eb3b4741f2c5f91"
+    },
+    "historical_safety": {
+      "path": "reports/PI_STAGE2_DATASET/safety_v5/replays.json",
+      "sha256": "9f97c1bbcf6d1f0f25b321dd7bfeb4d5ffa99c712220e7bd4bea63da4b6cf5de"
+    }
+  },
+  "totals": {
+    "train": {
+      "layouts": 180,
+      "tasks": 4320,
+      "measured": 96,
+      "checked_development": 0,
+      "strict_new_success": 0,
+      "physical": {
+        "layouts": 180,
+        "branch_tasks": 720,
+        "physical_witnesses": 720,
+        "topology": {
+          "blind_crossing": 60,
+          "passing_bay": 60,
+          "two_channels": 60
+        },
+        "motif": {
+          "open": 60,
+          "offset": 60,
+          "aperture": 60
+        },
+        "straight_start_goal_m_quartiles": [
+          16.601464,
+          17.0615095,
+          17.361342,
+          17.7054005,
+          18.247051
+        ],
+        "mouth_width_m_quartiles": [
+          2.758243,
+          3.43244175,
+          3.744045,
+          3.9827510000000004,
+          4.650033
+        ],
+        "braking_room_m_quartiles": [
+          1.653469,
+          1.90324,
+          2.211646,
+          2.5125305,
+          2.847645
+        ],
+        "onset_opening_x_m_quartiles": [
+          3.232733,
+          6.43866725,
+          8.169375,
+          9.21509725,
+          10.635415
+        ],
+        "initial_hidden_edge_count": {
+          "9": 149,
+          "6": 31
+        },
+        "long_dwell_s_quartiles": [
+          3.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0
+        ],
+        "short_dwell_s_quartiles": [
+          1.0,
+          1.0,
+          2.0,
+          3.0,
+          3.0
+        ],
+        "layouts_with_diagonal_target_motion": 96,
+        "time_slack_s_quartiles": [
+          14.5,
+          23.799999999999997,
+          24.0,
+          24.2,
+          24.5
+        ],
+        "physical_probe_contacts": {
+          "0:centre": 0,
+          "0:glance": 0,
+          "0:delayed": 0,
+          "0:staged": 0,
+          "1:centre": 0,
+          "1:glance": 0,
+          "1:delayed": 0,
+          "1:staged": 0,
+          "2:centre": 78,
+          "2:glance": 80,
+          "2:delayed": 40,
+          "2:staged": 0,
+          "3:centre": 0,
+          "3:glance": 0,
+          "3:delayed": 140,
+          "3:staged": 0
+        },
+        "motion_branch_outcome_contrasts": 258,
+        "observation": {
+          "physical_pair_count": 540,
+          "moving_earlier_than_stationary": 84,
+          "same_pace_glance_earlier": 0,
+          "centre_discriminated_before_crossing_with_two_ticks": 330,
+          "layouts_with_recent_history_alias": 173
+        }
+      }
+    },
+    "development": {
+      "layouts": 36,
+      "tasks": 648,
+      "measured": 0,
+      "checked_development": 4,
+      "strict_new_success": 0
+    },
+    "test": {
+      "layouts": 60,
+      "tasks": 1440,
+      "measured": 0,
+      "checked_development": 0,
+      "strict_new_success": 0,
+      "physical": {
+        "layouts": 60,
+        "branch_tasks": 240,
+        "physical_witnesses": 240,
+        "topology": {
+          "blind_crossing": 20,
+          "passing_bay": 20,
+          "two_channels": 20
+        },
+        "motif": {
+          "stepped": 30,
+          "staggered": 30
+        },
+        "straight_start_goal_m_quartiles": [
+          16.578919000000003,
+          17.01988475,
+          17.438178999999998,
+          17.704527,
+          18.309319
+        ],
+        "mouth_width_m_quartiles": [
+          2.822385,
+          3.5149047500000004,
+          3.7397055000000003,
+          4.0701865,
+          4.610403
+        ],
+        "braking_room_m_quartiles": [
+          1.650502,
+          1.94749325,
+          2.1930715,
+          2.50699075,
+          2.837424
+        ],
+        "onset_opening_x_m_quartiles": [
+          3.761995,
+          5.451127250000001,
+          7.6834755,
+          8.885334499999999,
+          10.274301
+        ],
+        "initial_hidden_edge_count": {
+          "9": 31,
+          "8": 19,
+          "7": 3,
+          "6": 7
+        },
+        "long_dwell_s_quartiles": [
+          3.0,
+          4.0,
+          5.5,
+          7.0,
+          8.0
+        ],
+        "short_dwell_s_quartiles": [
+          1.0,
+          1.0,
+          2.0,
+          2.25,
+          3.0
+        ],
+        "layouts_with_diagonal_target_motion": 30,
+        "time_slack_s_quartiles": [
+          15.099999999999998,
+          23.799999999999997,
+          24.0,
+          24.2,
+          24.5
+        ],
+        "physical_probe_contacts": {
+          "0:centre": 0,
+          "0:glance": 0,
+          "0:delayed": 0,
+          "0:staged": 0,
+          "1:centre": 0,
+          "1:glance": 0,
+          "1:delayed": 0,
+          "1:staged": 0,
+          "2:centre": 31,
+          "2:glance": 32,
+          "2:delayed": 8,
+          "2:staged": 0,
+          "3:centre": 0,
+          "3:glance": 0,
+          "3:delayed": 52,
+          "3:staged": 0
+        },
+        "motion_branch_outcome_contrasts": 91,
+        "observation": {
+          "physical_pair_count": 180,
+          "moving_earlier_than_stationary": 34,
+          "same_pace_glance_earlier": 0,
+          "centre_discriminated_before_crossing_with_two_ticks": 117,
+          "layouts_with_recent_history_alias": 60
+        }
+      }
+    }
+  }
+}

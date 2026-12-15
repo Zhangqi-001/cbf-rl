@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "families": ["blind_crossing", "passing_bay", "two_channels"],
+  "branch_order": ["absent", "depart", "short_return", "long_return"],
+  "splits": {
+    "train": {
+      "layouts_per_family": 60,
+      "first_layout_id": 48200000,
+      "geometry_seed": 1942001,
+      "first_dynamic_seed": 820000000,
+      "motifs": ["open", "offset", "aperture"]
+    },
+    "test": {
+      "layouts_per_family": 20,
+      "first_layout_id": 48400000,
+      "geometry_seed": 1942009,
+      "first_dynamic_seed": 840000000,
+      "motifs": ["stepped", "staggered"]
+    }
+  },
+  "delays_ms": [0, 50, 100, 150, 200, 250],
+  "primary_delay_ms": 100,
+  "physical_probe_speed_mps": 1.65,
+  "physical_probe_hold_buffer_m": 2.6,
+  "paired_delayed_release_s": 9.5,
+  "observation_probe_history": 12,
+  "online_sample_train_indices": [0, 10, 21, 31, 42, 52],
+  "online_sample_delays_ms": [0, 100, 250]
+}

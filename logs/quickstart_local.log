@@ -1,0 +1,7 @@
+[OK] Checkpoint SHA-256 verified: rt_ercs_rl.pt (b7c23eb1d77bdc82...)
+[OK] Loaded ParsimoniousERCSPolicy (trainable_params=96125, rule_params=0)
+[OK] Closed-loop unseen eval_v6 (79600000/3) RT-ERCS-RL: goal=True, contact=None, time=27.2s, state_evals=7310
+[OK] Closed-loop unseen eval_v6 (79600000/3) RT-ERCS-Rule: goal=True, contact=None, time=27.2s, state_evals=9061
+[OK] Formal eval_v6 (n=240) verified: RT-ERCS-RL SR=84.58% (queries=2599.1, misses=129, coll=0) | RT-ERCS-Rule SR=84.58% (queries=2926.5, misses=172, coll=0)
+[OK] Formal 54-task physical wall-clock verified: RT-ERCS-RL=43/54, RT-ERCS-Rule=45/54 (0 collisions)
+ALL QUICKSTART & REPRODUCIBILITY CHECKS PASSED.

@@ -1,0 +1,6097 @@
+{
+  "full_nonstationary": {
+    "sac_cbf_shield": {
+      "total": 240,
+      "goals": 196,
+      "success_rate_pct": 81.67,
+      "contacts": 0,
+      "timeouts": 44,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.91,
+      "mean_waiting_seconds": 8.5,
+      "min_dynamic_gap_m": 1.172,
+      "mean_bkp_calls": 0.0,
+      "mean_skipped_ticks": 0.0,
+      "mean_retained_ticks": 0.0,
+      "mean_candidates_requested": 0.0,
+      "mean_candidates_checked": 0.0,
+      "mean_req_k_per_active_call": 0.0,
+      "mean_chk_k_per_active_call": 0.0,
+      "mean_chk_k_per_fresh_search": 0.0,
+      "mean_req_k_per_fresh_search": 0.0,
+      "mean_effective_k_over_conflict_ticks": 0.0,
+      "mean_occ_tree_steps": 0.0,
+      "mean_state_evals": 0.0,
+      "mean_state_evals_goal_eps": 0.0,
+      "mean_certified_H": null,
+      "mean_active_bkp_eval_ms": 0.0,
+      "max_bkp_eval_ms": 0.0,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 51.39,
+      "chain_p95_mean_ms": 76.07,
+      "chain_p95_max_ms": 76.3,
+      "chain_max_overall_ms": 76.3,
+      "max_goal_dist_m": 0.799657,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 64,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 80.0
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 63,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.75
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 69,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        },
+        "offset": {
+          "total": 60,
+          "goal": 42,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 70.0
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "1": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 45,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 75.0
+        },
+        "3": {
+          "total": 60,
+          "goal": 46,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 76.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 196,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        }
+      },
+      "failures": [
+        "48600004/0@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/1@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/3@100ms",
+        "48600019/1@100ms",
+        "48600019/2@100ms",
+        "48600019/3@100ms",
+        "48600021/1@100ms",
+        "48600021/2@100ms",
+        "48600021/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/1@100ms",
+        "48600026/2@100ms",
+        "48600026/3@100ms",
+        "48600031/2@100ms",
+        "48600034/2@100ms",
+        "48600034/3@100ms",
+        "48600035/1@100ms",
+        "48600038/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600050/1@100ms",
+        "48600050/2@100ms",
+        "48600050/3@100ms",
+        "48600051/1@100ms",
+        "48600051/2@100ms",
+        "48600053/3@100ms",
+        "48600055/1@100ms",
+        "48600055/2@100ms",
+        "48600055/3@100ms"
+      ],
+      "success_rate": 0.8167,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 48.45,
+      "mean_deadline_misses": 0.0,
+      "category": "Safe RL Baseline",
+      "k_budget": 0
+    },
+    "tr_acr_safe_rl": {
+      "total": 240,
+      "goals": 196,
+      "success_rate_pct": 81.67,
+      "contacts": 0,
+      "timeouts": 44,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 986,
+      "episodes_with_80ms_miss": 24,
+      "over_80ms_tick_pct": 2.093,
+      "mean_goal_seconds": 16.18,
+      "mean_waiting_seconds": 8.36,
+      "min_dynamic_gap_m": 1.172,
+      "mean_bkp_calls": 9.05,
+      "mean_skipped_ticks": 0.0,
+      "mean_retained_ticks": 0.0,
+      "mean_candidates_requested": 106.1,
+      "mean_candidates_checked": 106.1,
+      "mean_req_k_per_active_call": 11.73,
+      "mean_chk_k_per_active_call": 11.73,
+      "mean_chk_k_per_fresh_search": 11.73,
+      "mean_req_k_per_fresh_search": 11.73,
+      "mean_effective_k_over_conflict_ticks": 11.73,
+      "mean_occ_tree_steps": 425.2,
+      "mean_state_evals": 4987.5,
+      "mean_state_evals_goal_eps": 2200.4,
+      "mean_certified_H": 46.0,
+      "mean_active_bkp_eval_ms": 8.81,
+      "max_bkp_eval_ms": 23.26,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 45.38,
+      "chain_p95_mean_ms": 74.94,
+      "chain_p95_max_ms": 98.45,
+      "chain_max_overall_ms": 100.3,
+      "max_goal_dist_m": 0.799914,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 67,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.75
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 63,
+          "contact": 0,
+          "misses_80ms": 170,
+          "sr_pct": 78.75
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 66,
+          "contact": 0,
+          "misses_80ms": 816,
+          "sr_pct": 82.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 170,
+          "sr_pct": 83.33
+        },
+        "offset": {
+          "total": 60,
+          "goal": 39,
+          "contact": 0,
+          "misses_80ms": 775,
+          "sr_pct": 65.0
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 41,
+          "sr_pct": 93.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 264,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 46,
+          "contact": 0,
+          "misses_80ms": 347,
+          "sr_pct": 76.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 48,
+          "contact": 0,
+          "misses_80ms": 109,
+          "sr_pct": 80.0
+        },
+        "3": {
+          "total": 60,
+          "goal": 43,
+          "contact": 0,
+          "misses_80ms": 266,
+          "sr_pct": 71.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 196,
+          "contact": 0,
+          "misses_80ms": 986,
+          "sr_pct": 81.67
+        }
+      },
+      "failures": [
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600008/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600015/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600019/2@100ms",
+        "48600023/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/1@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600034/2@100ms",
+        "48600034/3@100ms",
+        "48600035/2@100ms",
+        "48600035/3@100ms",
+        "48600038/0@100ms",
+        "48600038/1@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600045/1@100ms",
+        "48600046/3@100ms",
+        "48600050/1@100ms",
+        "48600050/2@100ms",
+        "48600050/3@100ms",
+        "48600051/1@100ms",
+        "48600051/3@100ms",
+        "48600053/3@100ms",
+        "48600055/1@100ms",
+        "48600057/3@100ms",
+        "48600059/1@100ms",
+        "48600059/2@100ms",
+        "48600059/3@100ms"
+      ],
+      "success_rate": 0.8167,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 45.96,
+      "mean_deadline_misses": 4.11,
+      "category": "Safe RL Baseline",
+      "k_budget": 0
+    },
+    "dmps_mpc_cbf_k4": {
+      "total": 240,
+      "goals": 212,
+      "success_rate_pct": 88.33,
+      "contacts": 0,
+      "timeouts": 28,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 11647,
+      "episodes_with_80ms_miss": 226,
+      "over_80ms_tick_pct": 25.641,
+      "mean_goal_seconds": 16.8,
+      "mean_waiting_seconds": 7.21,
+      "min_dynamic_gap_m": 0.53,
+      "mean_bkp_calls": 111.65,
+      "mean_skipped_ticks": 0.0,
+      "mean_retained_ticks": 3.63,
+      "mean_candidates_requested": 435.7,
+      "mean_candidates_checked": 435.7,
+      "mean_req_k_per_active_call": 3.9,
+      "mean_chk_k_per_active_call": 3.9,
+      "mean_chk_k_per_fresh_search": 4.0,
+      "mean_req_k_per_fresh_search": 4.0,
+      "mean_effective_k_over_conflict_ticks": 3.9,
+      "mean_occ_tree_steps": 9475.6,
+      "mean_state_evals": 37018.8,
+      "mean_state_evals_goal_eps": 27520.6,
+      "mean_certified_H": 81.7,
+      "mean_active_bkp_eval_ms": 23.75,
+      "max_bkp_eval_ms": 82.72,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 52.44,
+      "chain_p95_mean_ms": 87.29,
+      "chain_p95_max_ms": 93.41,
+      "chain_max_overall_ms": 103.88,
+      "max_goal_dist_m": 0.799653,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 67,
+          "contact": 0,
+          "misses_80ms": 4185,
+          "sr_pct": 83.75
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 72,
+          "contact": 0,
+          "misses_80ms": 3682,
+          "sr_pct": 90.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 73,
+          "contact": 0,
+          "misses_80ms": 3780,
+          "sr_pct": 91.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 2852,
+          "sr_pct": 93.33
+        },
+        "offset": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 3573,
+          "sr_pct": 81.67
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 1943,
+          "sr_pct": 95.0
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 3279,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 396,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 2498,
+          "sr_pct": 85.0
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 3580,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 5173,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 212,
+          "contact": 0,
+          "misses_80ms": 11647,
+          "sr_pct": 88.33
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600005/2@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/1@100ms",
+        "48600019/2@100ms",
+        "48600019/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600038/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/0@100ms",
+        "48600040/1@100ms",
+        "48600045/3@100ms",
+        "48600050/1@100ms",
+        "48600051/2@100ms",
+        "48600055/3@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8833,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 44.13,
+      "mean_deadline_misses": 48.53,
+      "category": "Predictive Safety Shield",
+      "k_budget": 4
+    },
+    "frenetix_contingency_k4": {
+      "total": 240,
+      "goals": 207,
+      "success_rate_pct": 86.25,
+      "contacts": 0,
+      "timeouts": 33,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 12204,
+      "episodes_with_80ms_miss": 226,
+      "over_80ms_tick_pct": 26.451,
+      "mean_goal_seconds": 16.71,
+      "mean_waiting_seconds": 7.6,
+      "min_dynamic_gap_m": 0.53,
+      "mean_bkp_calls": 116.02,
+      "mean_skipped_ticks": 0.0,
+      "mean_retained_ticks": 0.0,
+      "mean_candidates_requested": 464.1,
+      "mean_candidates_checked": 464.1,
+      "mean_req_k_per_active_call": 4.0,
+      "mean_chk_k_per_active_call": 4.0,
+      "mean_chk_k_per_fresh_search": 4.0,
+      "mean_req_k_per_fresh_search": 4.0,
+      "mean_effective_k_over_conflict_ticks": 4.0,
+      "mean_occ_tree_steps": 9861.4,
+      "mean_state_evals": 39445.7,
+      "mean_state_evals_goal_eps": 28367.8,
+      "mean_certified_H": 84.0,
+      "mean_active_bkp_eval_ms": 20.64,
+      "max_bkp_eval_ms": 68.11,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 53.11,
+      "chain_p95_mean_ms": 87.69,
+      "chain_p95_max_ms": 93.86,
+      "chain_max_overall_ms": 94.86,
+      "max_goal_dist_m": 0.799761,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 67,
+          "contact": 0,
+          "misses_80ms": 4186,
+          "sr_pct": 83.75
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 3909,
+          "sr_pct": 87.5
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 4109,
+          "sr_pct": 87.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 2970,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 3831,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 2124,
+          "sr_pct": 91.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 3279,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 396,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 2682,
+          "sr_pct": 83.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 3861,
+          "sr_pct": 81.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 5265,
+          "sr_pct": 81.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 207,
+          "contact": 0,
+          "misses_80ms": 12204,
+          "sr_pct": 86.25
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600005/2@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/1@100ms",
+        "48600019/2@100ms",
+        "48600019/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/2@100ms",
+        "48600026/3@100ms",
+        "48600038/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/0@100ms",
+        "48600040/1@100ms",
+        "48600045/3@100ms",
+        "48600050/1@100ms",
+        "48600051/2@100ms",
+        "48600053/3@100ms",
+        "48600055/1@100ms",
+        "48600055/2@100ms",
+        "48600055/3@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8625,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 45.08,
+      "mean_deadline_misses": 50.85,
+      "category": "Occlusion Contingency MPC",
+      "k_budget": 4
+    },
+    "learned_icem_mpc_k4": {
+      "total": 240,
+      "goals": 212,
+      "success_rate_pct": 88.33,
+      "contacts": 0,
+      "timeouts": 28,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 9155,
+      "episodes_with_80ms_miss": 224,
+      "over_80ms_tick_pct": 20.312,
+      "mean_goal_seconds": 16.64,
+      "mean_waiting_seconds": 7.03,
+      "min_dynamic_gap_m": 0.882,
+      "mean_bkp_calls": 107.76,
+      "mean_skipped_ticks": 0.0,
+      "mean_retained_ticks": 0.0,
+      "mean_candidates_requested": 431.0,
+      "mean_candidates_checked": 431.0,
+      "mean_req_k_per_active_call": 4.0,
+      "mean_chk_k_per_active_call": 4.0,
+      "mean_chk_k_per_fresh_search": 4.0,
+      "mean_req_k_per_fresh_search": 4.0,
+      "mean_effective_k_over_conflict_ticks": 4.0,
+      "mean_occ_tree_steps": 7896.0,
+      "mean_state_evals": 24505.7,
+      "mean_state_evals_goal_eps": 18929.1,
+      "mean_certified_H": 51.5,
+      "mean_active_bkp_eval_ms": 25.91,
+      "max_bkp_eval_ms": 71.74,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 50.38,
+      "chain_p95_mean_ms": 84.03,
+      "chain_p95_max_ms": 92.85,
+      "chain_max_overall_ms": 94.41,
+      "max_goal_dist_m": 0.799343,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 67,
+          "contact": 0,
+          "misses_80ms": 3282,
+          "sr_pct": 83.75
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 3040,
+          "sr_pct": 87.5
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 75,
+          "contact": 0,
+          "misses_80ms": 2833,
+          "sr_pct": 93.75
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 2313,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 2655,
+          "sr_pct": 86.67
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 1702,
+          "sr_pct": 95.0
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 48,
+          "contact": 0,
+          "misses_80ms": 2485,
+          "sr_pct": 80.0
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 286,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 2156,
+          "sr_pct": 83.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 2654,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 4059,
+          "sr_pct": 85.0
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 212,
+          "contact": 0,
+          "misses_80ms": 9155,
+          "sr_pct": 88.33
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600008/1@100ms",
+        "48600008/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/1@100ms",
+        "48600013/2@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600034/1@100ms",
+        "48600034/3@100ms",
+        "48600038/2@100ms",
+        "48600038/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600040/0@100ms",
+        "48600040/1@100ms",
+        "48600051/2@100ms",
+        "48600051/3@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8833,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 42.64,
+      "mean_deadline_misses": 38.15,
+      "category": "Learned Sampling MPC",
+      "k_budget": 4
+    },
+    "anytime_ucb_bsp_k4": {
+      "total": 240,
+      "goals": 213,
+      "success_rate_pct": 88.75,
+      "contacts": 0,
+      "timeouts": 27,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 9514,
+      "episodes_with_80ms_miss": 224,
+      "over_80ms_tick_pct": 21.11,
+      "mean_goal_seconds": 16.72,
+      "mean_waiting_seconds": 7.03,
+      "min_dynamic_gap_m": 0.42,
+      "mean_bkp_calls": 106.96,
+      "mean_skipped_ticks": 0.0,
+      "mean_retained_ticks": 0.0,
+      "mean_candidates_requested": 352.0,
+      "mean_candidates_checked": 336.4,
+      "mean_req_k_per_active_call": 3.29,
+      "mean_chk_k_per_active_call": 3.14,
+      "mean_chk_k_per_fresh_search": 3.14,
+      "mean_req_k_per_fresh_search": 3.29,
+      "mean_effective_k_over_conflict_ticks": 3.14,
+      "mean_occ_tree_steps": 9188.5,
+      "mean_state_evals": 24504.1,
+      "mean_state_evals_goal_eps": 18919.8,
+      "mean_certified_H": 57.5,
+      "mean_active_bkp_eval_ms": 43.11,
+      "max_bkp_eval_ms": 145.66,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 50.71,
+      "chain_p95_mean_ms": 82.27,
+      "chain_p95_max_ms": 86.8,
+      "chain_max_overall_ms": 89.36,
+      "max_goal_dist_m": 0.799324,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 3342,
+          "sr_pct": 85.0
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 71,
+          "contact": 0,
+          "misses_80ms": 3018,
+          "sr_pct": 88.75
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 74,
+          "contact": 0,
+          "misses_80ms": 3154,
+          "sr_pct": 92.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 2288,
+          "sr_pct": 95.0
+        },
+        "offset": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 2993,
+          "sr_pct": 83.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 1677,
+          "sr_pct": 95.0
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 2556,
+          "sr_pct": 81.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 362,
+          "sr_pct": 96.67
+        },
+        "1": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 2089,
+          "sr_pct": 83.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 2874,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 4189,
+          "sr_pct": 88.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 213,
+          "contact": 0,
+          "misses_80ms": 9514,
+          "sr_pct": 88.75
+        }
+      },
+      "failures": [
+        "48600004/0@100ms",
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600005/2@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/2@100ms",
+        "48600020/1@100ms",
+        "48600024/1@100ms",
+        "48600024/3@100ms",
+        "48600031/3@100ms",
+        "48600034/2@100ms",
+        "48600035/1@100ms",
+        "48600038/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600040/0@100ms",
+        "48600040/1@100ms",
+        "48600045/3@100ms",
+        "48600050/1@100ms",
+        "48600051/2@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8875,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 43.18,
+      "mean_deadline_misses": 39.64,
+      "category": "Anytime Belief Planning",
+      "k_budget": 4
+    },
+    "nonlearned_ada_skip_k4": {
+      "total": 240,
+      "goals": 217,
+      "success_rate_pct": 90.42,
+      "contacts": 0,
+      "timeouts": 23,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 8550,
+      "episodes_with_80ms_miss": 225,
+      "over_80ms_tick_pct": 19.165,
+      "mean_goal_seconds": 16.85,
+      "mean_waiting_seconds": 6.76,
+      "min_dynamic_gap_m": 0.53,
+      "mean_bkp_calls": 87.97,
+      "mean_skipped_ticks": 19.81,
+      "mean_retained_ticks": 5.38,
+      "mean_candidates_requested": 279.9,
+      "mean_candidates_checked": 278.9,
+      "mean_req_k_per_active_call": 3.18,
+      "mean_chk_k_per_active_call": 3.17,
+      "mean_chk_k_per_fresh_search": 3.31,
+      "mean_req_k_per_fresh_search": 3.32,
+      "mean_effective_k_over_conflict_ticks": 2.59,
+      "mean_occ_tree_steps": 7342.2,
+      "mean_state_evals": 20326.5,
+      "mean_state_evals_goal_eps": 16135.1,
+      "mean_certified_H": 57.0,
+      "mean_active_bkp_eval_ms": 27.83,
+      "max_bkp_eval_ms": 99.22,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 49.62,
+      "chain_p95_mean_ms": 82.18,
+      "chain_p95_max_ms": 86.59,
+      "chain_max_overall_ms": 95.02,
+      "max_goal_dist_m": 0.799384,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        4754,
+        4239,
+        336,
+        15246
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 72,
+          "contact": 0,
+          "misses_80ms": 2937,
+          "sr_pct": 90.0
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 2834,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 77,
+          "contact": 0,
+          "misses_80ms": 2779,
+          "sr_pct": 96.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 2352,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 54,
+          "contact": 0,
+          "misses_80ms": 2326,
+          "sr_pct": 90.0
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 1470,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 2402,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 388,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 1855,
+          "sr_pct": 88.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 2676,
+          "sr_pct": 88.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 3631,
+          "sr_pct": 86.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 217,
+          "contact": 0,
+          "misses_80ms": 8550,
+          "sr_pct": 90.42
+        }
+      },
+      "failures": [
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600009/1@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/1@100ms",
+        "48600019/2@100ms",
+        "48600020/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/3@100ms",
+        "48600034/1@100ms",
+        "48600035/1@100ms",
+        "48600038/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/0@100ms",
+        "48600040/1@100ms",
+        "48600050/2@100ms"
+      ],
+      "success_rate": 0.9042,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 42.74,
+      "mean_deadline_misses": 35.62,
+      "category": "Non-Learned Adaptive Rule",
+      "k_budget": 4
+    },
+    "sup_single_k1_skip": {
+      "total": 240,
+      "goals": 211,
+      "success_rate_pct": 87.92,
+      "contacts": 0,
+      "timeouts": 29,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 4140,
+      "episodes_with_80ms_miss": 208,
+      "over_80ms_tick_pct": 9.14,
+      "mean_goal_seconds": 16.66,
+      "mean_waiting_seconds": 7.25,
+      "min_dynamic_gap_m": 0.906,
+      "mean_bkp_calls": 86.87,
+      "mean_skipped_ticks": 21.35,
+      "mean_retained_ticks": 5.12,
+      "mean_candidates_requested": 86.9,
+      "mean_candidates_checked": 86.9,
+      "mean_req_k_per_active_call": 1.0,
+      "mean_chk_k_per_active_call": 1.0,
+      "mean_chk_k_per_fresh_search": 1.0,
+      "mean_req_k_per_fresh_search": 1.0,
+      "mean_effective_k_over_conflict_ticks": 0.8,
+      "mean_occ_tree_steps": 6344.5,
+      "mean_state_evals": 6344.5,
+      "mean_state_evals_goal_eps": 5051.2,
+      "mean_certified_H": 53.8,
+      "mean_active_bkp_eval_ms": 14.29,
+      "max_bkp_eval_ms": 46.92,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 47.66,
+      "chain_p95_mean_ms": 79.63,
+      "chain_p95_max_ms": 84.74,
+      "chain_max_overall_ms": 87.63,
+      "max_goal_dist_m": 0.799189,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        5125,
+        19618,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 67,
+          "contact": 0,
+          "misses_80ms": 1400,
+          "sr_pct": 83.75
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 1490,
+          "sr_pct": 87.5
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 74,
+          "contact": 0,
+          "misses_80ms": 1250,
+          "sr_pct": 92.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 54,
+          "contact": 0,
+          "misses_80ms": 1205,
+          "sr_pct": 90.0
+        },
+        "offset": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 1138,
+          "sr_pct": 85.0
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 674,
+          "sr_pct": 93.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 1123,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 75,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 892,
+          "sr_pct": 81.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 1213,
+          "sr_pct": 88.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 1960,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 211,
+          "contact": 0,
+          "misses_80ms": 4140,
+          "sr_pct": 87.92
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/3@100ms",
+        "48600008/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600015/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600019/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/1@100ms",
+        "48600026/2@100ms",
+        "48600026/3@100ms",
+        "48600034/1@100ms",
+        "48600038/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600050/2@100ms",
+        "48600053/3@100ms",
+        "48600056/3@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8792,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 42.83,
+      "mean_deadline_misses": 17.25,
+      "category": "Supervised K=1+Skip Rule",
+      "k_budget": 1
+    },
+    "at_lah_sbg_rl_k4": {
+      "total": 240,
+      "goals": 213,
+      "success_rate_pct": 88.75,
+      "contacts": 0,
+      "timeouts": 27,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 3277,
+      "episodes_with_80ms_miss": 208,
+      "over_80ms_tick_pct": 7.325,
+      "mean_goal_seconds": 16.57,
+      "mean_waiting_seconds": 6.96,
+      "min_dynamic_gap_m": 1.28,
+      "mean_bkp_calls": 71.02,
+      "mean_skipped_ticks": 36.05,
+      "mean_retained_ticks": 4.99,
+      "mean_candidates_requested": 72.9,
+      "mean_candidates_checked": 72.6,
+      "mean_req_k_per_active_call": 1.03,
+      "mean_chk_k_per_active_call": 1.02,
+      "mean_chk_k_per_fresh_search": 1.02,
+      "mean_req_k_per_fresh_search": 1.03,
+      "mean_effective_k_over_conflict_ticks": 0.68,
+      "mean_occ_tree_steps": 5140.9,
+      "mean_state_evals": 5244.5,
+      "mean_state_evals_goal_eps": 4391.3,
+      "mean_certified_H": 53.5,
+      "mean_active_bkp_eval_ms": 14.34,
+      "max_bkp_eval_ms": 50.42,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 47.31,
+      "chain_p95_mean_ms": 79.33,
+      "chain_p95_max_ms": 85.32,
+      "chain_max_overall_ms": 94.12,
+      "max_goal_dist_m": 0.79929,
+      "stage_mode_totals": [
+        9184,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        8653,
+        15699,
+        0,
+        147
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 1086,
+          "sr_pct": 85.0
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 72,
+          "contact": 0,
+          "misses_80ms": 1124,
+          "sr_pct": 90.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 73,
+          "contact": 0,
+          "misses_80ms": 1067,
+          "sr_pct": 91.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 947,
+          "sr_pct": 93.33
+        },
+        "offset": {
+          "total": 60,
+          "goal": 48,
+          "contact": 0,
+          "misses_80ms": 889,
+          "sr_pct": 80.0
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 588,
+          "sr_pct": 95.0
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 853,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 74,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 669,
+          "sr_pct": 85.0
+        },
+        "2": {
+          "total": 60,
+          "goal": 54,
+          "contact": 0,
+          "misses_80ms": 1025,
+          "sr_pct": 90.0
+        },
+        "3": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 1509,
+          "sr_pct": 81.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 213,
+          "contact": 0,
+          "misses_80ms": 3277,
+          "sr_pct": 88.75
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600015/1@100ms",
+        "48600015/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600034/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600046/3@100ms",
+        "48600050/3@100ms",
+        "48600051/2@100ms",
+        "48600059/1@100ms",
+        "48600059/3@100ms"
+      ],
+      "success_rate": 0.8875,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 42.95,
+      "mean_deadline_misses": 13.65,
+      "category": "Prior AT-LAH-SBG-RL",
+      "k_budget": 4
+    },
+    "cs_tube_only_at_rl_k4": {
+      "total": 240,
+      "goals": 211,
+      "success_rate_pct": 87.92,
+      "contacts": 0,
+      "timeouts": 29,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 2131,
+      "episodes_with_80ms_miss": 207,
+      "over_80ms_tick_pct": 4.715,
+      "mean_goal_seconds": 16.61,
+      "mean_waiting_seconds": 7.28,
+      "min_dynamic_gap_m": 1.28,
+      "mean_bkp_calls": 48.52,
+      "mean_skipped_ticks": 59.02,
+      "mean_retained_ticks": 5.16,
+      "mean_candidates_requested": 49.6,
+      "mean_candidates_checked": 49.4,
+      "mean_req_k_per_active_call": 1.02,
+      "mean_chk_k_per_active_call": 1.02,
+      "mean_chk_k_per_fresh_search": 1.02,
+      "mean_req_k_per_fresh_search": 1.02,
+      "mean_effective_k_over_conflict_ticks": 0.46,
+      "mean_occ_tree_steps": 3322.7,
+      "mean_state_evals": 3378.0,
+      "mean_state_evals_goal_eps": 3210.7,
+      "mean_certified_H": 53.2,
+      "mean_active_bkp_eval_ms": 13.83,
+      "max_bkp_eval_ms": 42.13,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 46.42,
+      "chain_p95_mean_ms": 78.19,
+      "chain_p95_max_ms": 84.22,
+      "chain_max_overall_ms": 94.0,
+      "max_goal_dist_m": 0.799283,
+      "stage_mode_totals": [
+        9210,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        14166,
+        10740,
+        0,
+        86
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 67,
+          "contact": 0,
+          "misses_80ms": 749,
+          "sr_pct": 83.75
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 69,
+          "contact": 0,
+          "misses_80ms": 616,
+          "sr_pct": 86.25
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 75,
+          "contact": 0,
+          "misses_80ms": 766,
+          "sr_pct": 93.75
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 696,
+          "sr_pct": 95.0
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 551,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 360,
+          "sr_pct": 91.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 524,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 72,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 448,
+          "sr_pct": 83.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 729,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 882,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 211,
+          "contact": 0,
+          "misses_80ms": 2131,
+          "sr_pct": 87.92
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/3@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600015/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600019/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/3@100ms",
+        "48600034/2@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600050/2@100ms",
+        "48600053/3@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8792,
+      "mean_zero_query_rides": 1.75,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 42.75,
+      "mean_deadline_misses": 8.88,
+      "category": "Ablation: Thm1 Tube + Old RL",
+      "k_budget": 4
+    },
+    "cs_smdp_init_k4": {
+      "total": 240,
+      "goals": 209,
+      "success_rate_pct": 87.08,
+      "contacts": 1,
+      "timeouts": 30,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 3799,
+      "episodes_with_80ms_miss": 221,
+      "over_80ms_tick_pct": 8.338,
+      "mean_goal_seconds": 16.74,
+      "mean_waiting_seconds": 7.39,
+      "min_dynamic_gap_m": 0.008,
+      "mean_bkp_calls": 50.88,
+      "mean_skipped_ticks": 60.08,
+      "mean_retained_ticks": 5.08,
+      "mean_candidates_requested": 148.8,
+      "mean_candidates_checked": 146.8,
+      "mean_req_k_per_active_call": 2.93,
+      "mean_chk_k_per_active_call": 2.89,
+      "mean_chk_k_per_fresh_search": 3.1,
+      "mean_req_k_per_fresh_search": 3.14,
+      "mean_effective_k_over_conflict_ticks": 1.32,
+      "mean_occ_tree_steps": 3643.3,
+      "mean_state_evals": 9283.4,
+      "mean_state_evals_goal_eps": 8496.3,
+      "mean_certified_H": 54.6,
+      "mean_active_bkp_eval_ms": 23.43,
+      "max_bkp_eval_ms": 75.1,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 47.43,
+      "chain_p95_mean_ms": 79.94,
+      "chain_p95_max_ms": 85.24,
+      "chain_max_overall_ms": 89.11,
+      "max_goal_dist_m": 0.79878,
+      "stage_mode_totals": [
+        9398,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        15635,
+        3479,
+        125,
+        7794
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 66,
+          "contact": 1,
+          "misses_80ms": 1475,
+          "sr_pct": 82.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 983,
+          "sr_pct": 87.5
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 73,
+          "contact": 0,
+          "misses_80ms": 1341,
+          "sr_pct": 91.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 1285,
+          "sr_pct": 93.33
+        },
+        "offset": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 974,
+          "sr_pct": 83.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 52,
+          "contact": 1,
+          "misses_80ms": 598,
+          "sr_pct": 86.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 942,
+          "sr_pct": 85.0
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 203,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 48,
+          "contact": 0,
+          "misses_80ms": 858,
+          "sr_pct": 80.0
+        },
+        "2": {
+          "total": 60,
+          "goal": 50,
+          "contact": 1,
+          "misses_80ms": 1307,
+          "sr_pct": 83.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 1431,
+          "sr_pct": 85.0
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 209,
+          "contact": 1,
+          "misses_80ms": 3799,
+          "sr_pct": 87.08
+        }
+      },
+      "failures": [
+        "48600001/2@100ms",
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600005/2@100ms",
+        "48600009/1@100ms",
+        "48600009/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/1@100ms",
+        "48600031/1@100ms",
+        "48600034/2@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600045/1@100ms",
+        "48600050/1@100ms",
+        "48600053/3@100ms",
+        "48600054/3@100ms",
+        "48600055/2@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8708,
+      "mean_zero_query_rides": 1.77,
+      "mean_tube_upgrades": 0.08,
+      "total_tube_invalidations": 1,
+      "mean_dropped_frames": 44.82,
+      "mean_deadline_misses": 15.83,
+      "category": "Ablation: CS-SMDP Warm-Start (No RL)",
+      "k_budget": 4
+    },
+    "cs_smdp_at_grpo_k4": {
+      "total": 240,
+      "goals": 203,
+      "success_rate_pct": 84.58,
+      "contacts": 1,
+      "timeouts": 36,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 3242,
+      "episodes_with_80ms_miss": 211,
+      "over_80ms_tick_pct": 6.935,
+      "mean_goal_seconds": 16.78,
+      "mean_waiting_seconds": 7.88,
+      "min_dynamic_gap_m": 0.008,
+      "mean_bkp_calls": 47.44,
+      "mean_skipped_ticks": 62.72,
+      "mean_retained_ticks": 4.72,
+      "mean_candidates_requested": 122.0,
+      "mean_candidates_checked": 121.0,
+      "mean_req_k_per_active_call": 2.57,
+      "mean_chk_k_per_active_call": 2.55,
+      "mean_chk_k_per_fresh_search": 2.72,
+      "mean_req_k_per_fresh_search": 2.74,
+      "mean_effective_k_over_conflict_ticks": 1.1,
+      "mean_occ_tree_steps": 3304.5,
+      "mean_state_evals": 7443.4,
+      "mean_state_evals_goal_eps": 7115.8,
+      "mean_certified_H": 52.8,
+      "mean_active_bkp_eval_ms": 20.96,
+      "max_bkp_eval_ms": 67.62,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 47.1,
+      "chain_p95_mean_ms": 79.17,
+      "chain_p95_max_ms": 85.1,
+      "chain_max_overall_ms": 87.51,
+      "max_goal_dist_m": 0.799958,
+      "stage_mode_totals": [
+        8848,
+        0,
+        0,
+        1554
+      ],
+      "halt_mode_totals": [
+        16185,
+        4601,
+        0,
+        5964
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 65,
+          "contact": 1,
+          "misses_80ms": 1354,
+          "sr_pct": 81.25
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 72,
+          "contact": 0,
+          "misses_80ms": 868,
+          "sr_pct": 90.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 66,
+          "contact": 0,
+          "misses_80ms": 1020,
+          "sr_pct": 82.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 1207,
+          "sr_pct": 96.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 46,
+          "contact": 0,
+          "misses_80ms": 781,
+          "sr_pct": 76.67
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 48,
+          "contact": 1,
+          "misses_80ms": 383,
+          "sr_pct": 80.0
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 871,
+          "sr_pct": 85.0
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 181,
+          "sr_pct": 96.67
+        },
+        "1": {
+          "total": 60,
+          "goal": 44,
+          "contact": 0,
+          "misses_80ms": 769,
+          "sr_pct": 73.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 50,
+          "contact": 1,
+          "misses_80ms": 1084,
+          "sr_pct": 83.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 1208,
+          "sr_pct": 85.0
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 203,
+          "contact": 1,
+          "misses_80ms": 3242,
+          "sr_pct": 84.58
+        }
+      },
+      "failures": [
+        "48600001/2@100ms",
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600008/1@100ms",
+        "48600009/1@100ms",
+        "48600009/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600015/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600019/2@100ms",
+        "48600024/1@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600031/1@100ms",
+        "48600034/2@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600041/1@100ms",
+        "48600041/3@100ms",
+        "48600045/1@100ms",
+        "48600050/1@100ms",
+        "48600051/1@100ms",
+        "48600053/0@100ms",
+        "48600053/1@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms",
+        "48600055/1@100ms",
+        "48600059/1@100ms",
+        "48600059/2@100ms"
+      ],
+      "success_rate": 0.8458,
+      "mean_zero_query_rides": 1.3,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 1,
+      "mean_dropped_frames": 46.08,
+      "mean_deadline_misses": 13.51,
+      "category": "Ablation: CS-SMDP w/ AT-GRPO Credit",
+      "k_budget": 4
+    },
+    "cs_smdp_no_moving_ride_k4": {
+      "total": 240,
+      "goals": 211,
+      "success_rate_pct": 87.92,
+      "contacts": 0,
+      "timeouts": 29,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 2202,
+      "episodes_with_80ms_miss": 207,
+      "over_80ms_tick_pct": 4.855,
+      "mean_goal_seconds": 16.68,
+      "mean_waiting_seconds": 7.35,
+      "min_dynamic_gap_m": 0.906,
+      "mean_bkp_calls": 53.62,
+      "mean_skipped_ticks": 58.62,
+      "mean_retained_ticks": 5.02,
+      "mean_candidates_requested": 54.3,
+      "mean_candidates_checked": 54.2,
+      "mean_req_k_per_active_call": 1.01,
+      "mean_chk_k_per_active_call": 1.01,
+      "mean_chk_k_per_fresh_search": 1.01,
+      "mean_req_k_per_fresh_search": 1.01,
+      "mean_effective_k_over_conflict_ticks": 0.48,
+      "mean_occ_tree_steps": 3621.0,
+      "mean_state_evals": 3659.6,
+      "mean_state_evals_goal_eps": 3537.8,
+      "mean_certified_H": 54.1,
+      "mean_active_bkp_eval_ms": 13.59,
+      "max_bkp_eval_ms": 52.38,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 46.59,
+      "chain_p95_mean_ms": 78.34,
+      "chain_p95_max_ms": 84.27,
+      "chain_max_overall_ms": 87.28,
+      "max_goal_dist_m": 0.799563,
+      "stage_mode_totals": [
+        9216,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        14070,
+        10800,
+        0,
+        55
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 737,
+          "sr_pct": 85.0
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 658,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 75,
+          "contact": 0,
+          "misses_80ms": 807,
+          "sr_pct": 93.75
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 696,
+          "sr_pct": 93.33
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 566,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 370,
+          "sr_pct": 93.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 570,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 69,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 470,
+          "sr_pct": 83.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 763,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 900,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 211,
+          "contact": 0,
+          "misses_80ms": 2202,
+          "sr_pct": 87.92
+        }
+      },
+      "failures": [
+        "48600004/3@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600015/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600019/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/3@100ms",
+        "48600034/1@100ms",
+        "48600034/2@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600050/2@100ms",
+        "48600056/3@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8792,
+      "mean_zero_query_rides": 1.65,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 42.41,
+      "mean_deadline_misses": 9.18,
+      "category": "Ablation: w/o Moving Ride",
+      "k_budget": 4
+    },
+    "cs_smdp_rl_k1": {
+      "total": 240,
+      "goals": 212,
+      "success_rate_pct": 88.33,
+      "contacts": 0,
+      "timeouts": 28,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 2111,
+      "episodes_with_80ms_miss": 206,
+      "over_80ms_tick_pct": 4.677,
+      "mean_goal_seconds": 16.67,
+      "mean_waiting_seconds": 7.23,
+      "min_dynamic_gap_m": 0.906,
+      "mean_bkp_calls": 48.54,
+      "mean_skipped_ticks": 58.4,
+      "mean_retained_ticks": 5.28,
+      "mean_candidates_requested": 48.5,
+      "mean_candidates_checked": 48.5,
+      "mean_req_k_per_active_call": 1.0,
+      "mean_chk_k_per_active_call": 1.0,
+      "mean_chk_k_per_fresh_search": 1.0,
+      "mean_req_k_per_fresh_search": 1.0,
+      "mean_effective_k_over_conflict_ticks": 0.45,
+      "mean_occ_tree_steps": 3333.7,
+      "mean_state_evals": 3333.7,
+      "mean_state_evals_goal_eps": 3187.3,
+      "mean_certified_H": 54.0,
+      "mean_active_bkp_eval_ms": 13.79,
+      "max_bkp_eval_ms": 41.84,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 46.4,
+      "chain_p95_mean_ms": 78.19,
+      "chain_p95_max_ms": 84.22,
+      "chain_max_overall_ms": 87.28,
+      "max_goal_dist_m": 0.799563,
+      "stage_mode_totals": [
+        9193,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        15282,
+        10837,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 733,
+          "sr_pct": 85.0
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 69,
+          "contact": 0,
+          "misses_80ms": 595,
+          "sr_pct": 86.25
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 75,
+          "contact": 0,
+          "misses_80ms": 783,
+          "sr_pct": 93.75
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 671,
+          "sr_pct": 95.0
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 545,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 353,
+          "sr_pct": 93.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 542,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 67,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 437,
+          "sr_pct": 85.0
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 726,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 881,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 212,
+          "contact": 0,
+          "misses_80ms": 2111,
+          "sr_pct": 88.33
+        }
+      },
+      "failures": [
+        "48600004/3@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600015/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600019/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/3@100ms",
+        "48600034/2@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600050/2@100ms",
+        "48600056/3@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8833,
+      "mean_zero_query_rides": 1.91,
+      "mean_tube_upgrades": 0.01,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 42.55,
+      "mean_deadline_misses": 8.8,
+      "category": "Proposed CS-SMDP-RL (B=1)",
+      "k_budget": 1
+    },
+    "cs_smdp_rl_k2": {
+      "total": 240,
+      "goals": 212,
+      "success_rate_pct": 88.33,
+      "contacts": 0,
+      "timeouts": 28,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 2112,
+      "episodes_with_80ms_miss": 206,
+      "over_80ms_tick_pct": 4.679,
+      "mean_goal_seconds": 16.67,
+      "mean_waiting_seconds": 7.23,
+      "min_dynamic_gap_m": 0.906,
+      "mean_bkp_calls": 48.54,
+      "mean_skipped_ticks": 58.4,
+      "mean_retained_ticks": 5.28,
+      "mean_candidates_requested": 48.5,
+      "mean_candidates_checked": 48.5,
+      "mean_req_k_per_active_call": 1.0,
+      "mean_chk_k_per_active_call": 1.0,
+      "mean_chk_k_per_fresh_search": 1.0,
+      "mean_req_k_per_fresh_search": 1.0,
+      "mean_effective_k_over_conflict_ticks": 0.45,
+      "mean_occ_tree_steps": 3336.1,
+      "mean_state_evals": 3336.1,
+      "mean_state_evals_goal_eps": 3189.6,
+      "mean_certified_H": 54.0,
+      "mean_active_bkp_eval_ms": 13.43,
+      "max_bkp_eval_ms": 40.54,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 46.4,
+      "chain_p95_mean_ms": 78.19,
+      "chain_p95_max_ms": 84.22,
+      "chain_max_overall_ms": 87.28,
+      "max_goal_dist_m": 0.799563,
+      "stage_mode_totals": [
+        9193,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        15280,
+        10838,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 733,
+          "sr_pct": 85.0
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 69,
+          "contact": 0,
+          "misses_80ms": 596,
+          "sr_pct": 86.25
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 75,
+          "contact": 0,
+          "misses_80ms": 783,
+          "sr_pct": 93.75
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 671,
+          "sr_pct": 95.0
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 546,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 353,
+          "sr_pct": 93.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 542,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 67,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 437,
+          "sr_pct": 85.0
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 726,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 882,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 212,
+          "contact": 0,
+          "misses_80ms": 2112,
+          "sr_pct": 88.33
+        }
+      },
+      "failures": [
+        "48600004/3@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600015/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600019/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/3@100ms",
+        "48600034/2@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600050/2@100ms",
+        "48600056/3@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8833,
+      "mean_zero_query_rides": 1.9,
+      "mean_tube_upgrades": 0.01,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 42.55,
+      "mean_deadline_misses": 8.8,
+      "category": "Proposed CS-SMDP-RL (B=2)",
+      "k_budget": 2
+    },
+    "cs_smdp_rl_k4": {
+      "total": 240,
+      "goals": 212,
+      "success_rate_pct": 88.33,
+      "contacts": 0,
+      "timeouts": 28,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 2121,
+      "episodes_with_80ms_miss": 206,
+      "over_80ms_tick_pct": 4.699,
+      "mean_goal_seconds": 16.67,
+      "mean_waiting_seconds": 7.24,
+      "min_dynamic_gap_m": 0.906,
+      "mean_bkp_calls": 48.3,
+      "mean_skipped_ticks": 58.62,
+      "mean_retained_ticks": 5.26,
+      "mean_candidates_requested": 48.9,
+      "mean_candidates_checked": 48.9,
+      "mean_req_k_per_active_call": 1.01,
+      "mean_chk_k_per_active_call": 1.01,
+      "mean_chk_k_per_fresh_search": 1.01,
+      "mean_req_k_per_fresh_search": 1.01,
+      "mean_effective_k_over_conflict_ticks": 0.46,
+      "mean_occ_tree_steps": 3321.4,
+      "mean_state_evals": 3357.8,
+      "mean_state_evals_goal_eps": 3202.1,
+      "mean_certified_H": 54.0,
+      "mean_active_bkp_eval_ms": 13.54,
+      "max_bkp_eval_ms": 43.28,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 46.4,
+      "chain_p95_mean_ms": 78.19,
+      "chain_p95_max_ms": 84.22,
+      "chain_max_overall_ms": 87.28,
+      "max_goal_dist_m": 0.799563,
+      "stage_mode_totals": [
+        9191,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        15332,
+        10732,
+        0,
+        50
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 733,
+          "sr_pct": 85.0
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 69,
+          "contact": 0,
+          "misses_80ms": 605,
+          "sr_pct": 86.25
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 75,
+          "contact": 0,
+          "misses_80ms": 783,
+          "sr_pct": 93.75
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 668,
+          "sr_pct": 95.0
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 548,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 56,
+          "contact": 0,
+          "misses_80ms": 354,
+          "sr_pct": 93.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 551,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 67,
+          "sr_pct": 98.33
+        },
+        "1": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 445,
+          "sr_pct": 85.0
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 727,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 882,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 212,
+          "contact": 0,
+          "misses_80ms": 2121,
+          "sr_pct": 88.33
+        }
+      },
+      "failures": [
+        "48600004/3@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600015/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600019/3@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600025/2@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/3@100ms",
+        "48600034/2@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600050/2@100ms",
+        "48600056/3@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8833,
+      "mean_zero_query_rides": 1.89,
+      "mean_tube_upgrades": 0.01,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 42.45,
+      "mean_deadline_misses": 8.84,
+      "category": "Proposed CS-SMDP-RL (B=4)",
+      "k_budget": 4
+    }
+  },
+  "tv_delay": {
+    "dmps_mpc_cbf_k4": {
+      "total": 240,
+      "goals": 215,
+      "success_rate_pct": 89.58,
+      "contacts": 0,
+      "timeouts": 25,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.41,
+      "mean_waiting_seconds": 6.75,
+      "min_dynamic_gap_m": 1.172,
+      "mean_bkp_calls": 105.88,
+      "mean_skipped_ticks": 0.0,
+      "mean_retained_ticks": 4.5,
+      "mean_candidates_requested": 410.0,
+      "mean_candidates_checked": 410.0,
+      "mean_req_k_per_active_call": 3.87,
+      "mean_chk_k_per_active_call": 3.87,
+      "mean_chk_k_per_fresh_search": 4.0,
+      "mean_req_k_per_fresh_search": 4.0,
+      "mean_effective_k_over_conflict_ticks": 3.87,
+      "mean_occ_tree_steps": 8976.0,
+      "mean_state_evals": 34825.6,
+      "mean_state_evals_goal_eps": 26227.1,
+      "mean_certified_H": 80.6,
+      "mean_active_bkp_eval_ms": 23.77,
+      "max_bkp_eval_ms": 74.35,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 29.07,
+      "chain_p95_mean_ms": 59.94,
+      "chain_p95_max_ms": 76.3,
+      "chain_max_overall_ms": 76.3,
+      "max_goal_dist_m": 0.799565,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 71,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.75
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 74,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 92.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "3": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 215,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 89.58
+        }
+      },
+      "failures": [
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600047/1@100ms",
+        "48600050/2@100ms",
+        "48600050/3@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms"
+      ],
+      "success_rate": 0.8958,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 0.0,
+      "category": "Predictive Safety Shield",
+      "k_budget": 4
+    },
+    "nonlearned_ada_skip_k4": {
+      "total": 240,
+      "goals": 215,
+      "success_rate_pct": 89.58,
+      "contacts": 0,
+      "timeouts": 25,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.41,
+      "mean_waiting_seconds": 6.75,
+      "min_dynamic_gap_m": 1.172,
+      "mean_bkp_calls": 80.93,
+      "mean_skipped_ticks": 25.2,
+      "mean_retained_ticks": 5.53,
+      "mean_candidates_requested": 289.5,
+      "mean_candidates_checked": 288.8,
+      "mean_req_k_per_active_call": 3.58,
+      "mean_chk_k_per_active_call": 3.57,
+      "mean_chk_k_per_fresh_search": 3.76,
+      "mean_req_k_per_fresh_search": 3.77,
+      "mean_effective_k_over_conflict_ticks": 2.72,
+      "mean_occ_tree_steps": 6805.0,
+      "mean_state_evals": 20929.0,
+      "mean_state_evals_goal_eps": 16312.5,
+      "mean_certified_H": 54.3,
+      "mean_active_bkp_eval_ms": 31.46,
+      "max_bkp_eval_ms": 80.86,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 29.07,
+      "chain_p95_mean_ms": 59.85,
+      "chain_p95_max_ms": 76.3,
+      "chain_max_overall_ms": 76.3,
+      "max_goal_dist_m": 0.799887,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        6047,
+        1216,
+        293,
+        16588
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 71,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.75
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 74,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 92.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "3": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 215,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 89.58
+        }
+      },
+      "failures": [
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600047/1@100ms",
+        "48600050/2@100ms",
+        "48600050/3@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms"
+      ],
+      "success_rate": 0.8958,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 0.0,
+      "category": "Non-Learned Adaptive Rule",
+      "k_budget": 4
+    },
+    "sup_single_k1_skip": {
+      "total": 240,
+      "goals": 212,
+      "success_rate_pct": 88.33,
+      "contacts": 0,
+      "timeouts": 28,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.32,
+      "mean_waiting_seconds": 6.98,
+      "min_dynamic_gap_m": 1.172,
+      "mean_bkp_calls": 81.97,
+      "mean_skipped_ticks": 26.38,
+      "mean_retained_ticks": 5.28,
+      "mean_candidates_requested": 82.0,
+      "mean_candidates_checked": 82.0,
+      "mean_req_k_per_active_call": 1.0,
+      "mean_chk_k_per_active_call": 1.0,
+      "mean_chk_k_per_fresh_search": 1.0,
+      "mean_req_k_per_fresh_search": 1.0,
+      "mean_effective_k_over_conflict_ticks": 0.76,
+      "mean_occ_tree_steps": 5934.4,
+      "mean_state_evals": 5934.4,
+      "mean_state_evals_goal_eps": 4597.1,
+      "mean_certified_H": 51.8,
+      "mean_active_bkp_eval_ms": 14.83,
+      "max_bkp_eval_ms": 49.05,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 29.08,
+      "chain_p95_mean_ms": 59.95,
+      "chain_p95_max_ms": 76.3,
+      "chain_max_overall_ms": 76.3,
+      "max_goal_dist_m": 0.798151,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        6331,
+        18407,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 74,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 92.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 212,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.33
+        }
+      },
+      "failures": [
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/1@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600034/2@100ms",
+        "48600034/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600047/1@100ms",
+        "48600050/2@100ms",
+        "48600050/3@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms"
+      ],
+      "success_rate": 0.8833,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 0.0,
+      "category": "Supervised K=1+Skip Rule",
+      "k_budget": 1
+    },
+    "at_lah_sbg_rl_k4": {
+      "total": 240,
+      "goals": 212,
+      "success_rate_pct": 88.33,
+      "contacts": 0,
+      "timeouts": 28,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.32,
+      "mean_waiting_seconds": 6.98,
+      "min_dynamic_gap_m": 1.172,
+      "mean_bkp_calls": 69.25,
+      "mean_skipped_ticks": 39.09,
+      "mean_retained_ticks": 5.29,
+      "mean_candidates_requested": 70.1,
+      "mean_candidates_checked": 69.8,
+      "mean_req_k_per_active_call": 1.01,
+      "mean_chk_k_per_active_call": 1.01,
+      "mean_chk_k_per_fresh_search": 1.01,
+      "mean_req_k_per_fresh_search": 1.01,
+      "mean_effective_k_over_conflict_ticks": 0.64,
+      "mean_occ_tree_steps": 4980.5,
+      "mean_state_evals": 5017.5,
+      "mean_state_evals_goal_eps": 4088.5,
+      "mean_certified_H": 51.8,
+      "mean_active_bkp_eval_ms": 14.55,
+      "max_bkp_eval_ms": 46.86,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 29.08,
+      "chain_p95_mean_ms": 59.95,
+      "chain_p95_max_ms": 76.3,
+      "chain_max_overall_ms": 76.3,
+      "max_goal_dist_m": 0.798151,
+      "stage_mode_totals": [
+        8852,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        9381,
+        15285,
+        0,
+        65
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 74,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 92.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 212,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.33
+        }
+      },
+      "failures": [
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/1@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600034/2@100ms",
+        "48600034/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600047/1@100ms",
+        "48600050/2@100ms",
+        "48600050/3@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms"
+      ],
+      "success_rate": 0.8833,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 0.0,
+      "category": "Prior AT-LAH-SBG-RL",
+      "k_budget": 4
+    },
+    "cs_smdp_at_grpo_k4": {
+      "total": 240,
+      "goals": 206,
+      "success_rate_pct": 85.83,
+      "contacts": 0,
+      "timeouts": 34,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.35,
+      "mean_waiting_seconds": 7.34,
+      "min_dynamic_gap_m": 1.172,
+      "mean_bkp_calls": 48.24,
+      "mean_skipped_ticks": 55.01,
+      "mean_retained_ticks": 4.85,
+      "mean_candidates_requested": 139.7,
+      "mean_candidates_checked": 138.7,
+      "mean_req_k_per_active_call": 2.9,
+      "mean_chk_k_per_active_call": 2.88,
+      "mean_chk_k_per_fresh_search": 3.09,
+      "mean_req_k_per_fresh_search": 3.11,
+      "mean_effective_k_over_conflict_ticks": 1.34,
+      "mean_occ_tree_steps": 3356.9,
+      "mean_state_evals": 8438.9,
+      "mean_state_evals_goal_eps": 7926.3,
+      "mean_certified_H": 51.3,
+      "mean_active_bkp_eval_ms": 23.67,
+      "max_bkp_eval_ms": 63.65,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 29.07,
+      "chain_p95_mean_ms": 60.05,
+      "chain_p95_max_ms": 76.3,
+      "chain_max_overall_ms": 76.3,
+      "max_goal_dist_m": 0.798151,
+      "stage_mode_totals": [
+        8203,
+        0,
+        0,
+        1201
+      ],
+      "halt_mode_totals": [
+        14365,
+        3441,
+        0,
+        7314
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 71,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.75
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 65,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 43,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 71.67
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 95.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "3": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 206,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.83
+        }
+      },
+      "failures": [
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600041/1@100ms",
+        "48600045/1@100ms",
+        "48600047/1@100ms",
+        "48600050/2@100ms",
+        "48600050/3@100ms",
+        "48600051/1@100ms",
+        "48600053/0@100ms",
+        "48600053/1@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms",
+        "48600055/1@100ms",
+        "48600059/0@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8583,
+      "mean_zero_query_rides": 1.42,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 0.0,
+      "category": "Ablation: CS-SMDP w/ AT-GRPO Credit",
+      "k_budget": 4
+    },
+    "cs_smdp_rl_k4": {
+      "total": 240,
+      "goals": 212,
+      "success_rate_pct": 88.33,
+      "contacts": 0,
+      "timeouts": 28,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.32,
+      "mean_waiting_seconds": 6.98,
+      "min_dynamic_gap_m": 1.172,
+      "mean_bkp_calls": 50.97,
+      "mean_skipped_ticks": 55.49,
+      "mean_retained_ticks": 5.29,
+      "mean_candidates_requested": 51.7,
+      "mean_candidates_checked": 51.7,
+      "mean_req_k_per_active_call": 1.01,
+      "mean_chk_k_per_active_call": 1.01,
+      "mean_chk_k_per_fresh_search": 1.02,
+      "mean_req_k_per_fresh_search": 1.02,
+      "mean_effective_k_over_conflict_ticks": 0.49,
+      "mean_occ_tree_steps": 3481.2,
+      "mean_state_evals": 3525.8,
+      "mean_state_evals_goal_eps": 3216.7,
+      "mean_certified_H": 52.5,
+      "mean_active_bkp_eval_ms": 14.36,
+      "max_bkp_eval_ms": 45.58,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 29.08,
+      "chain_p95_mean_ms": 59.95,
+      "chain_p95_max_ms": 76.3,
+      "chain_max_overall_ms": 76.3,
+      "max_goal_dist_m": 0.798151,
+      "stage_mode_totals": [
+        8855,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        14587,
+        11357,
+        0,
+        58
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 74,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 92.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 212,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.33
+        }
+      },
+      "failures": [
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/1@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600034/2@100ms",
+        "48600034/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600047/1@100ms",
+        "48600050/2@100ms",
+        "48600050/3@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms"
+      ],
+      "success_rate": 0.8833,
+      "mean_zero_query_rides": 1.9,
+      "mean_tube_upgrades": 0.01,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 0.0,
+      "category": "Proposed CS-SMDP-RL (B=4)",
+      "k_budget": 4
+    }
+  },
+  "load_burst": {
+    "dmps_mpc_cbf_k4": {
+      "total": 240,
+      "goals": 216,
+      "success_rate_pct": 90.0,
+      "contacts": 0,
+      "timeouts": 24,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 10223,
+      "episodes_with_80ms_miss": 225,
+      "over_80ms_tick_pct": 22.927,
+      "mean_goal_seconds": 16.75,
+      "mean_waiting_seconds": 6.83,
+      "min_dynamic_gap_m": 0.354,
+      "mean_bkp_calls": 107.91,
+      "mean_skipped_ticks": 0.0,
+      "mean_retained_ticks": 4.27,
+      "mean_candidates_requested": 418.8,
+      "mean_candidates_checked": 418.8,
+      "mean_req_k_per_active_call": 3.88,
+      "mean_chk_k_per_active_call": 3.88,
+      "mean_chk_k_per_fresh_search": 4.0,
+      "mean_req_k_per_fresh_search": 4.0,
+      "mean_effective_k_over_conflict_ticks": 3.88,
+      "mean_occ_tree_steps": 9152.7,
+      "mean_state_evals": 35581.3,
+      "mean_state_evals_goal_eps": 27436.5,
+      "mean_certified_H": 81.0,
+      "mean_active_bkp_eval_ms": 24.76,
+      "max_bkp_eval_ms": 68.58,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 50.39,
+      "chain_p95_mean_ms": 86.7,
+      "chain_p95_max_ms": 93.24,
+      "chain_max_overall_ms": 93.65,
+      "max_goal_dist_m": 0.799938,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 69,
+          "contact": 0,
+          "misses_80ms": 3726,
+          "sr_pct": 86.25
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 3438,
+          "sr_pct": 87.5
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 77,
+          "contact": 0,
+          "misses_80ms": 3059,
+          "sr_pct": 96.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 2570,
+          "sr_pct": 96.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 3385,
+          "sr_pct": 81.67
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 1751,
+          "sr_pct": 95.0
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 2517,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 328,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 2261,
+          "sr_pct": 85.0
+        },
+        "2": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 3013,
+          "sr_pct": 88.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 4621,
+          "sr_pct": 86.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 216,
+          "contact": 0,
+          "misses_80ms": 10223,
+          "sr_pct": 90.0
+        }
+      },
+      "failures": [
+        "48600003/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/1@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600035/1@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms"
+      ],
+      "success_rate": 0.9,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 42.6,
+      "category": "Predictive Safety Shield",
+      "k_budget": 4
+    },
+    "nonlearned_ada_skip_k4": {
+      "total": 240,
+      "goals": 215,
+      "success_rate_pct": 89.58,
+      "contacts": 0,
+      "timeouts": 25,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 7597,
+      "episodes_with_80ms_miss": 223,
+      "over_80ms_tick_pct": 16.992,
+      "mean_goal_seconds": 16.73,
+      "mean_waiting_seconds": 6.82,
+      "min_dynamic_gap_m": 0.354,
+      "mean_bkp_calls": 84.25,
+      "mean_skipped_ticks": 24.64,
+      "mean_retained_ticks": 5.41,
+      "mean_candidates_requested": 276.4,
+      "mean_candidates_checked": 275.6,
+      "mean_req_k_per_active_call": 3.28,
+      "mean_chk_k_per_active_call": 3.27,
+      "mean_chk_k_per_fresh_search": 3.43,
+      "mean_req_k_per_fresh_search": 3.44,
+      "mean_effective_k_over_conflict_ticks": 2.53,
+      "mean_occ_tree_steps": 7041.5,
+      "mean_state_evals": 20041.0,
+      "mean_state_evals_goal_eps": 15619.4,
+      "mean_certified_H": 56.7,
+      "mean_active_bkp_eval_ms": 28.99,
+      "max_bkp_eval_ms": 79.16,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 47.71,
+      "chain_p95_mean_ms": 81.76,
+      "chain_p95_max_ms": 86.67,
+      "chain_max_overall_ms": 87.45,
+      "max_goal_dist_m": 0.799563,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        5914,
+        3344,
+        304,
+        15273
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 69,
+          "contact": 0,
+          "misses_80ms": 2798,
+          "sr_pct": 86.25
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 2486,
+          "sr_pct": 87.5
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 76,
+          "contact": 0,
+          "misses_80ms": 2313,
+          "sr_pct": 95.0
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 2087,
+          "sr_pct": 95.0
+        },
+        "offset": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 2540,
+          "sr_pct": 83.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 1238,
+          "sr_pct": 95.0
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 1732,
+          "sr_pct": 85.0
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 323,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 1907,
+          "sr_pct": 83.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 2234,
+          "sr_pct": 88.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 3133,
+          "sr_pct": 86.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 215,
+          "contact": 0,
+          "misses_80ms": 7597,
+          "sr_pct": 89.58
+        }
+      },
+      "failures": [
+        "48600003/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/1@100ms",
+        "48600019/1@100ms",
+        "48600020/2@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600031/3@100ms",
+        "48600035/1@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600050/1@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms"
+      ],
+      "success_rate": 0.8958,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 31.65,
+      "category": "Non-Learned Adaptive Rule",
+      "k_budget": 4
+    },
+    "sup_single_k1_skip": {
+      "total": 240,
+      "goals": 221,
+      "success_rate_pct": 92.08,
+      "contacts": 0,
+      "timeouts": 19,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 2878,
+      "episodes_with_80ms_miss": 186,
+      "over_80ms_tick_pct": 6.549,
+      "mean_goal_seconds": 16.88,
+      "mean_waiting_seconds": 6.43,
+      "min_dynamic_gap_m": 1.134,
+      "mean_bkp_calls": 81.15,
+      "mean_skipped_ticks": 23.43,
+      "mean_retained_ticks": 5.3,
+      "mean_candidates_requested": 81.2,
+      "mean_candidates_checked": 81.2,
+      "mean_req_k_per_active_call": 1.0,
+      "mean_chk_k_per_active_call": 1.0,
+      "mean_chk_k_per_fresh_search": 1.0,
+      "mean_req_k_per_fresh_search": 1.0,
+      "mean_effective_k_over_conflict_ticks": 0.78,
+      "mean_occ_tree_steps": 5866.8,
+      "mean_state_evals": 5866.8,
+      "mean_state_evals_goal_eps": 4925.7,
+      "mean_certified_H": 53.0,
+      "mean_active_bkp_eval_ms": 14.72,
+      "max_bkp_eval_ms": 43.58,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 45.43,
+      "chain_p95_mean_ms": 78.81,
+      "chain_p95_max_ms": 85.06,
+      "chain_max_overall_ms": 86.63,
+      "max_goal_dist_m": 0.799982,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        5624,
+        18203,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 985,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 73,
+          "contact": 0,
+          "misses_80ms": 1073,
+          "sr_pct": 91.25
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 78,
+          "contact": 0,
+          "misses_80ms": 820,
+          "sr_pct": 97.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 786,
+          "sr_pct": 95.0
+        },
+        "offset": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 822,
+          "sr_pct": 88.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 481,
+          "sr_pct": 100.0
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 789,
+          "sr_pct": 85.0
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 68,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 645,
+          "sr_pct": 86.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 54,
+          "contact": 0,
+          "misses_80ms": 874,
+          "sr_pct": 90.0
+        },
+        "3": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 1291,
+          "sr_pct": 91.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 221,
+          "contact": 0,
+          "misses_80ms": 2878,
+          "sr_pct": 92.08
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/1@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600034/2@100ms",
+        "48600034/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600040/1@100ms",
+        "48600047/1@100ms"
+      ],
+      "success_rate": 0.9208,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 11.99,
+      "category": "Supervised K=1+Skip Rule",
+      "k_budget": 1
+    },
+    "at_lah_sbg_rl_k4": {
+      "total": 240,
+      "goals": 221,
+      "success_rate_pct": 92.08,
+      "contacts": 0,
+      "timeouts": 19,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 2502,
+      "episodes_with_80ms_miss": 185,
+      "over_80ms_tick_pct": 5.713,
+      "mean_goal_seconds": 16.81,
+      "mean_waiting_seconds": 6.35,
+      "min_dynamic_gap_m": 1.134,
+      "mean_bkp_calls": 69.9,
+      "mean_skipped_ticks": 34.15,
+      "mean_retained_ticks": 5.34,
+      "mean_candidates_requested": 71.5,
+      "mean_candidates_checked": 71.2,
+      "mean_req_k_per_active_call": 1.02,
+      "mean_chk_k_per_active_call": 1.02,
+      "mean_chk_k_per_fresh_search": 1.02,
+      "mean_req_k_per_fresh_search": 1.02,
+      "mean_effective_k_over_conflict_ticks": 0.68,
+      "mean_occ_tree_steps": 5014.1,
+      "mean_state_evals": 5096.7,
+      "mean_state_evals_goal_eps": 4397.6,
+      "mean_certified_H": 52.8,
+      "mean_active_bkp_eval_ms": 18.36,
+      "max_bkp_eval_ms": 64.6,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 45.13,
+      "chain_p95_mean_ms": 78.49,
+      "chain_p95_max_ms": 84.75,
+      "chain_max_overall_ms": 92.92,
+      "max_goal_dist_m": 0.799706,
+      "stage_mode_totals": [
+        8842,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        8196,
+        15368,
+        0,
+        128
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 859,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 73,
+          "contact": 0,
+          "misses_80ms": 908,
+          "sr_pct": 91.25
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 78,
+          "contact": 0,
+          "misses_80ms": 735,
+          "sr_pct": 97.5
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 698,
+          "sr_pct": 96.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 734,
+          "sr_pct": 88.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 429,
+          "sr_pct": 98.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 641,
+          "sr_pct": 85.0
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 67,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 591,
+          "sr_pct": 88.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 770,
+          "sr_pct": 91.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 1074,
+          "sr_pct": 88.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 221,
+          "contact": 0,
+          "misses_80ms": 2502,
+          "sr_pct": 92.08
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/1@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600031/3@100ms",
+        "48600034/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600040/1@100ms",
+        "48600053/3@100ms"
+      ],
+      "success_rate": 0.9208,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 10.43,
+      "category": "Prior AT-LAH-SBG-RL",
+      "k_budget": 4
+    },
+    "cs_smdp_at_grpo_k4": {
+      "total": 240,
+      "goals": 211,
+      "success_rate_pct": 87.92,
+      "contacts": 0,
+      "timeouts": 29,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 2965,
+      "episodes_with_80ms_miss": 204,
+      "over_80ms_tick_pct": 6.474,
+      "mean_goal_seconds": 16.89,
+      "mean_waiting_seconds": 7.13,
+      "min_dynamic_gap_m": 1.047,
+      "mean_bkp_calls": 50.77,
+      "mean_skipped_ticks": 52.55,
+      "mean_retained_ticks": 5.08,
+      "mean_candidates_requested": 130.1,
+      "mean_candidates_checked": 129.1,
+      "mean_req_k_per_active_call": 2.56,
+      "mean_chk_k_per_active_call": 2.54,
+      "mean_chk_k_per_fresh_search": 2.71,
+      "mean_req_k_per_fresh_search": 2.74,
+      "mean_effective_k_over_conflict_ticks": 1.25,
+      "mean_occ_tree_steps": 3503.5,
+      "mean_state_evals": 7934.2,
+      "mean_state_evals_goal_eps": 7726.7,
+      "mean_certified_H": 52.5,
+      "mean_active_bkp_eval_ms": 24.55,
+      "max_bkp_eval_ms": 126.27,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 45.2,
+      "chain_p95_mean_ms": 78.58,
+      "chain_p95_max_ms": 85.56,
+      "chain_max_overall_ms": 87.68,
+      "max_goal_dist_m": 0.798939,
+      "stage_mode_totals": [
+        8102,
+        0,
+        0,
+        1204
+      ],
+      "halt_mode_totals": [
+        13830,
+        4957,
+        0,
+        6344
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 1273,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 74,
+          "contact": 0,
+          "misses_80ms": 841,
+          "sr_pct": 92.5
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 67,
+          "contact": 0,
+          "misses_80ms": 851,
+          "sr_pct": 83.75
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 1001,
+          "sr_pct": 98.33
+        },
+        "offset": {
+          "total": 60,
+          "goal": 48,
+          "contact": 0,
+          "misses_80ms": 794,
+          "sr_pct": 80.0
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 405,
+          "sr_pct": 86.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 765,
+          "sr_pct": 86.67
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 192,
+          "sr_pct": 95.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 611,
+          "sr_pct": 78.33
+        },
+        "2": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 1003,
+          "sr_pct": 88.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 54,
+          "contact": 0,
+          "misses_80ms": 1159,
+          "sr_pct": 90.0
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 211,
+          "contact": 0,
+          "misses_80ms": 2965,
+          "sr_pct": 87.92
+        }
+      },
+      "failures": [
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/1@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600041/1@100ms",
+        "48600045/1@100ms",
+        "48600047/1@100ms",
+        "48600051/1@100ms",
+        "48600053/0@100ms",
+        "48600053/1@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms",
+        "48600055/1@100ms",
+        "48600059/0@100ms",
+        "48600059/1@100ms"
+      ],
+      "success_rate": 0.8792,
+      "mean_zero_query_rides": 1.42,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 12.35,
+      "category": "Ablation: CS-SMDP w/ AT-GRPO Credit",
+      "k_budget": 4
+    },
+    "cs_smdp_rl_k4": {
+      "total": 240,
+      "goals": 219,
+      "success_rate_pct": 91.25,
+      "contacts": 0,
+      "timeouts": 21,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 1936,
+      "episodes_with_80ms_miss": 182,
+      "over_80ms_tick_pct": 4.394,
+      "mean_goal_seconds": 16.76,
+      "mean_waiting_seconds": 6.48,
+      "min_dynamic_gap_m": 1.117,
+      "mean_bkp_calls": 53.8,
+      "mean_skipped_ticks": 49.97,
+      "mean_retained_ticks": 5.4,
+      "mean_candidates_requested": 54.4,
+      "mean_candidates_checked": 54.3,
+      "mean_req_k_per_active_call": 1.01,
+      "mean_chk_k_per_active_call": 1.01,
+      "mean_chk_k_per_fresh_search": 1.01,
+      "mean_req_k_per_fresh_search": 1.01,
+      "mean_effective_k_over_conflict_ticks": 0.52,
+      "mean_occ_tree_steps": 3674.3,
+      "mean_state_evals": 3707.3,
+      "mean_state_evals_goal_eps": 3441.4,
+      "mean_certified_H": 52.8,
+      "mean_active_bkp_eval_ms": 15.97,
+      "max_bkp_eval_ms": 92.4,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 44.48,
+      "chain_p95_mean_ms": 77.68,
+      "chain_p95_max_ms": 84.79,
+      "chain_max_overall_ms": 86.75,
+      "max_goal_dist_m": 0.799668,
+      "stage_mode_totals": [
+        8811,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        13287,
+        12006,
+        0,
+        45
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 70,
+          "contact": 0,
+          "misses_80ms": 672,
+          "sr_pct": 87.5
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 72,
+          "contact": 0,
+          "misses_80ms": 606,
+          "sr_pct": 90.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 77,
+          "contact": 0,
+          "misses_80ms": 658,
+          "sr_pct": 96.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 57,
+          "contact": 0,
+          "misses_80ms": 575,
+          "sr_pct": 95.0
+        },
+        "offset": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 538,
+          "sr_pct": 86.67
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 59,
+          "contact": 0,
+          "misses_80ms": 357,
+          "sr_pct": 98.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 51,
+          "contact": 0,
+          "misses_80ms": 466,
+          "sr_pct": 85.0
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 64,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 450,
+          "sr_pct": 86.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 54,
+          "contact": 0,
+          "misses_80ms": 655,
+          "sr_pct": 90.0
+        },
+        "3": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 767,
+          "sr_pct": 88.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 219,
+          "contact": 0,
+          "misses_80ms": 1936,
+          "sr_pct": 91.25
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/1@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600031/3@100ms",
+        "48600034/2@100ms",
+        "48600034/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600040/1@100ms",
+        "48600047/1@100ms",
+        "48600053/3@100ms"
+      ],
+      "success_rate": 0.9125,
+      "mean_zero_query_rides": 1.82,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 0.0,
+      "mean_deadline_misses": 8.07,
+      "category": "Proposed CS-SMDP-RL (B=4)",
+      "k_budget": 4
+    }
+  },
+  "obs_dropout": {
+    "dmps_mpc_cbf_k4": {
+      "total": 240,
+      "goals": 210,
+      "success_rate_pct": 87.5,
+      "contacts": 0,
+      "timeouts": 30,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.43,
+      "mean_waiting_seconds": 7.29,
+      "min_dynamic_gap_m": 1.145,
+      "mean_bkp_calls": 110.06,
+      "mean_skipped_ticks": 0.0,
+      "mean_retained_ticks": 4.44,
+      "mean_candidates_requested": 426.9,
+      "mean_candidates_checked": 426.9,
+      "mean_req_k_per_active_call": 3.88,
+      "mean_chk_k_per_active_call": 3.88,
+      "mean_chk_k_per_fresh_search": 4.0,
+      "mean_req_k_per_fresh_search": 4.0,
+      "mean_effective_k_over_conflict_ticks": 3.88,
+      "mean_occ_tree_steps": 9331.1,
+      "mean_state_evals": 36263.4,
+      "mean_state_evals_goal_eps": 25936.6,
+      "mean_certified_H": 80.5,
+      "mean_active_bkp_eval_ms": 26.07,
+      "max_bkp_eval_ms": 122.99,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 25.69,
+      "chain_p95_mean_ms": 26.3,
+      "chain_p95_max_ms": 26.3,
+      "chain_max_overall_ms": 26.3,
+      "max_goal_dist_m": 0.79826,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 65,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.25
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 77,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 210,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600016/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600034/1@100ms",
+        "48600035/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600050/1@100ms",
+        "48600050/3@100ms"
+      ],
+      "success_rate": 0.875,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 43.53,
+      "mean_deadline_misses": 0.0,
+      "category": "Predictive Safety Shield",
+      "k_budget": 4
+    },
+    "nonlearned_ada_skip_k4": {
+      "total": 240,
+      "goals": 210,
+      "success_rate_pct": 87.5,
+      "contacts": 0,
+      "timeouts": 30,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.43,
+      "mean_waiting_seconds": 7.29,
+      "min_dynamic_gap_m": 1.145,
+      "mean_bkp_calls": 86.76,
+      "mean_skipped_ticks": 23.57,
+      "mean_retained_ticks": 5.38,
+      "mean_candidates_requested": 328.2,
+      "mean_candidates_checked": 327.4,
+      "mean_req_k_per_active_call": 3.78,
+      "mean_chk_k_per_active_call": 3.77,
+      "mean_chk_k_per_fresh_search": 3.96,
+      "mean_req_k_per_fresh_search": 3.97,
+      "mean_effective_k_over_conflict_ticks": 2.97,
+      "mean_occ_tree_steps": 7339.8,
+      "mean_state_evals": 23651.4,
+      "mean_state_evals_goal_eps": 17886.4,
+      "mean_certified_H": 55.2,
+      "mean_active_bkp_eval_ms": 33.26,
+      "max_bkp_eval_ms": 138.4,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 25.69,
+      "chain_p95_mean_ms": 26.3,
+      "chain_p95_max_ms": 26.3,
+      "chain_max_overall_ms": 26.3,
+      "max_goal_dist_m": 0.797843,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        5656,
+        0,
+        323,
+        19207
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 65,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.25
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 77,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 210,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600016/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600034/1@100ms",
+        "48600035/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600050/1@100ms",
+        "48600050/3@100ms"
+      ],
+      "success_rate": 0.875,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 43.52,
+      "mean_deadline_misses": 0.0,
+      "category": "Non-Learned Adaptive Rule",
+      "k_budget": 4
+    },
+    "sup_single_k1_skip": {
+      "total": 240,
+      "goals": 210,
+      "success_rate_pct": 87.5,
+      "contacts": 0,
+      "timeouts": 30,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.45,
+      "mean_waiting_seconds": 7.29,
+      "min_dynamic_gap_m": 1.145,
+      "mean_bkp_calls": 86.91,
+      "mean_skipped_ticks": 23.57,
+      "mean_retained_ticks": 5.28,
+      "mean_candidates_requested": 86.9,
+      "mean_candidates_checked": 86.9,
+      "mean_req_k_per_active_call": 1.0,
+      "mean_chk_k_per_active_call": 1.0,
+      "mean_chk_k_per_fresh_search": 1.0,
+      "mean_req_k_per_fresh_search": 1.0,
+      "mean_effective_k_over_conflict_ticks": 0.79,
+      "mean_occ_tree_steps": 6328.8,
+      "mean_state_evals": 6328.8,
+      "mean_state_evals_goal_eps": 4894.4,
+      "mean_certified_H": 52.8,
+      "mean_active_bkp_eval_ms": 11.83,
+      "max_bkp_eval_ms": 47.26,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 25.69,
+      "chain_p95_mean_ms": 26.3,
+      "chain_p95_max_ms": 26.3,
+      "chain_max_overall_ms": 26.3,
+      "max_goal_dist_m": 0.799991,
+      "stage_mode_totals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        5656,
+        19592,
+        0,
+        0
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 65,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.25
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 77,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 210,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600016/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600034/1@100ms",
+        "48600035/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600050/1@100ms",
+        "48600050/3@100ms"
+      ],
+      "success_rate": 0.875,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 43.52,
+      "mean_deadline_misses": 0.0,
+      "category": "Supervised K=1+Skip Rule",
+      "k_budget": 1
+    },
+    "at_lah_sbg_rl_k4": {
+      "total": 240,
+      "goals": 210,
+      "success_rate_pct": 87.5,
+      "contacts": 0,
+      "timeouts": 30,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.45,
+      "mean_waiting_seconds": 7.29,
+      "min_dynamic_gap_m": 1.145,
+      "mean_bkp_calls": 70.75,
+      "mean_skipped_ticks": 39.74,
+      "mean_retained_ticks": 5.31,
+      "mean_candidates_requested": 71.5,
+      "mean_candidates_checked": 71.3,
+      "mean_req_k_per_active_call": 1.01,
+      "mean_chk_k_per_active_call": 1.01,
+      "mean_chk_k_per_fresh_search": 1.01,
+      "mean_req_k_per_fresh_search": 1.01,
+      "mean_effective_k_over_conflict_ticks": 0.65,
+      "mean_occ_tree_steps": 5114.9,
+      "mean_state_evals": 5152.3,
+      "mean_state_evals_goal_eps": 4224.0,
+      "mean_certified_H": 52.8,
+      "mean_active_bkp_eval_ms": 11.66,
+      "max_bkp_eval_ms": 48.1,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 25.69,
+      "chain_p95_mean_ms": 26.3,
+      "chain_p95_max_ms": 26.3,
+      "chain_max_overall_ms": 26.3,
+      "max_goal_dist_m": 0.797837,
+      "stage_mode_totals": [
+        8748,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        9538,
+        15646,
+        0,
+        60
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 65,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.25
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 77,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 210,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600016/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600034/1@100ms",
+        "48600035/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600050/1@100ms",
+        "48600050/3@100ms"
+      ],
+      "success_rate": 0.875,
+      "mean_zero_query_rides": 0.0,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 43.52,
+      "mean_deadline_misses": 0.0,
+      "category": "Prior AT-LAH-SBG-RL",
+      "k_budget": 4
+    },
+    "cs_smdp_at_grpo_k4": {
+      "total": 240,
+      "goals": 201,
+      "success_rate_pct": 83.75,
+      "contacts": 0,
+      "timeouts": 39,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.21,
+      "mean_waiting_seconds": 7.8,
+      "min_dynamic_gap_m": 1.145,
+      "mean_bkp_calls": 45.18,
+      "mean_skipped_ticks": 62.15,
+      "mean_retained_ticks": 4.72,
+      "mean_candidates_requested": 133.6,
+      "mean_candidates_checked": 132.7,
+      "mean_req_k_per_active_call": 2.96,
+      "mean_chk_k_per_active_call": 2.94,
+      "mean_chk_k_per_fresh_search": 3.16,
+      "mean_req_k_per_fresh_search": 3.18,
+      "mean_effective_k_over_conflict_ticks": 1.24,
+      "mean_occ_tree_steps": 3145.0,
+      "mean_state_evals": 8104.7,
+      "mean_state_evals_goal_eps": 7368.1,
+      "mean_certified_H": 52.5,
+      "mean_active_bkp_eval_ms": 18.22,
+      "max_bkp_eval_ms": 69.08,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 25.69,
+      "chain_p95_mean_ms": 26.3,
+      "chain_p95_max_ms": 26.3,
+      "chain_max_overall_ms": 26.3,
+      "max_goal_dist_m": 0.797558,
+      "stage_mode_totals": [
+        7227,
+        0,
+        0,
+        1469
+      ],
+      "halt_mode_totals": [
+        16047,
+        2971,
+        0,
+        7073
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 65,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.25
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 43,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 71.67
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 53,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 88.33
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "1": {
+          "total": 60,
+          "goal": 46,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 76.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        },
+        "3": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 201,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.75
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600016/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600034/1@100ms",
+        "48600035/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600041/0@100ms",
+        "48600041/2@100ms",
+        "48600050/1@100ms",
+        "48600050/3@100ms",
+        "48600051/1@100ms",
+        "48600053/0@100ms",
+        "48600053/2@100ms",
+        "48600053/3@100ms",
+        "48600055/1@100ms",
+        "48600059/1@100ms",
+        "48600059/3@100ms"
+      ],
+      "success_rate": 0.8375,
+      "mean_zero_query_rides": 1.39,
+      "mean_tube_upgrades": 0.0,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 44.88,
+      "mean_deadline_misses": 0.0,
+      "category": "Ablation: CS-SMDP w/ AT-GRPO Credit",
+      "k_budget": 4
+    },
+    "cs_smdp_rl_k4": {
+      "total": 240,
+      "goals": 210,
+      "success_rate_pct": 87.5,
+      "contacts": 0,
+      "timeouts": 30,
+      "executor_budget_ms": 80.0,
+      "deadline_misses_80ms": 0,
+      "episodes_with_80ms_miss": 0,
+      "over_80ms_tick_pct": 0.0,
+      "mean_goal_seconds": 16.44,
+      "mean_waiting_seconds": 7.29,
+      "min_dynamic_gap_m": 1.145,
+      "mean_bkp_calls": 47.51,
+      "mean_skipped_ticks": 61.03,
+      "mean_retained_ticks": 5.28,
+      "mean_candidates_requested": 47.9,
+      "mean_candidates_checked": 47.9,
+      "mean_req_k_per_active_call": 1.01,
+      "mean_chk_k_per_active_call": 1.01,
+      "mean_chk_k_per_fresh_search": 1.01,
+      "mean_req_k_per_fresh_search": 1.01,
+      "mean_effective_k_over_conflict_ticks": 0.44,
+      "mean_occ_tree_steps": 3249.8,
+      "mean_state_evals": 3275.2,
+      "mean_state_evals_goal_eps": 3071.8,
+      "mean_certified_H": 53.5,
+      "mean_active_bkp_eval_ms": 11.1,
+      "max_bkp_eval_ms": 48.33,
+      "mean_filter_ms": 22.0,
+      "chain_mean_ms": 25.69,
+      "chain_p95_mean_ms": 26.3,
+      "chain_p95_max_ms": 26.3,
+      "chain_max_overall_ms": 26.3,
+      "max_goal_dist_m": 0.799352,
+      "stage_mode_totals": [
+        8749,
+        0,
+        0,
+        0
+      ],
+      "halt_mode_totals": [
+        15914,
+        10572,
+        0,
+        34
+      ],
+      "by_family": {
+        "blind_crossing": {
+          "total": 80,
+          "goal": 65,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.25
+        },
+        "passing_bay": {
+          "total": 80,
+          "goal": 68,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 85.0
+        },
+        "two_channels": {
+          "total": 80,
+          "goal": 77,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.25
+        }
+      },
+      "by_motif": {
+        "aperture": {
+          "total": 60,
+          "goal": 55,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 91.67
+        },
+        "offset": {
+          "total": 60,
+          "goal": 47,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 78.33
+        },
+        "staggered": {
+          "total": 60,
+          "goal": 58,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 96.67
+        },
+        "stepped": {
+          "total": 60,
+          "goal": 50,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 83.33
+        }
+      },
+      "by_branch": {
+        "0": {
+          "total": 60,
+          "goal": 60,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 100.0
+        },
+        "1": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        },
+        "2": {
+          "total": 60,
+          "goal": 52,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 86.67
+        },
+        "3": {
+          "total": 60,
+          "goal": 49,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 81.67
+        }
+      },
+      "by_delay": {
+        "100": {
+          "total": 240,
+          "goal": 210,
+          "contact": 0,
+          "misses_80ms": 0,
+          "sr_pct": 87.5
+        }
+      },
+      "failures": [
+        "48600004/1@100ms",
+        "48600004/2@100ms",
+        "48600004/3@100ms",
+        "48600007/2@100ms",
+        "48600007/3@100ms",
+        "48600009/1@100ms",
+        "48600011/1@100ms",
+        "48600011/2@100ms",
+        "48600011/3@100ms",
+        "48600013/2@100ms",
+        "48600016/1@100ms",
+        "48600016/2@100ms",
+        "48600016/3@100ms",
+        "48600018/3@100ms",
+        "48600019/1@100ms",
+        "48600024/1@100ms",
+        "48600024/2@100ms",
+        "48600024/3@100ms",
+        "48600026/3@100ms",
+        "48600031/1@100ms",
+        "48600031/2@100ms",
+        "48600031/3@100ms",
+        "48600034/1@100ms",
+        "48600035/3@100ms",
+        "48600039/1@100ms",
+        "48600039/2@100ms",
+        "48600039/3@100ms",
+        "48600040/1@100ms",
+        "48600050/1@100ms",
+        "48600050/3@100ms"
+      ],
+      "success_rate": 0.875,
+      "mean_zero_query_rides": 1.97,
+      "mean_tube_upgrades": 0.01,
+      "total_tube_invalidations": 0,
+      "mean_dropped_frames": 43.51,
+      "mean_deadline_misses": 0.0,
+      "category": "Proposed CS-SMDP-RL (B=4)",
+      "k_budget": 4
+    }
+  }
+}

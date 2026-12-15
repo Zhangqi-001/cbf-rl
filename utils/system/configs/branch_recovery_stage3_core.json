@@ -1,0 +1,28 @@
+{
+  "seed": 1943007,
+  "training_layouts_per_topology": 12,
+  "audit_layouts_per_topology": 3,
+  "probe_pairs_per_episode": 3,
+  "exploration_probability": 0.32,
+  "delay_cycle_ms": [0, 50, 100, 150, 200, 250],
+  "exit_progress_m": 0.8,
+  "mode_bank": [
+    [1.0, 0.55, 0.2, -0.9],
+    [2.0, 0.55, 0.2, -0.9],
+    [1.0, -0.55, -0.55, -0.9],
+    [2.0, -0.55, -0.55, -0.9],
+    [3.0, -0.6, 0.0, -0.9]
+  ],
+  "hidden": 96,
+  "batch_size": 128,
+  "learning_rate": 0.0003,
+  "updates": 2200,
+  "risk_weight": 3.0,
+  "risk_temperature": 0.25,
+  "entropy": 0.18,
+  "behavior_kl": 0.8,
+  "value_conservatism": 0.15,
+  "target_tau": 0.01,
+  "audit_support_tolerance": 0.00001,
+  "development_delay_ms": 100
+}

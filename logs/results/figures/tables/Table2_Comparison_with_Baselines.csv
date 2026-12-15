@@ -1,0 +1,14 @@
+Method / Controller,Category,test_240 (n=240),eval_v3 Non-St (n=240),eval_v6 Nom. (n=240),eval_v6 Non-St (n=240),eval_v6 Misses,Collisions
+SAC-CBF Shield,Safe RL + CBF,85.00% (0.00k),81.67% (0.00k),—,—,—,0
+TR-ACR Safe RL,Safe RL + Shield,85.00% (2.83k),81.67% (4.99k),—,—,—,0
+Frenetix Contingency (B=4),Occlusion MPC,86.25% (35.72k),86.25% (39.45k),—,—,—,0
+DMPS-CBF Shield (B=4),Predictive Shield,87.92% (33.36k),88.33% (37.02k),—,—,—,0
+Learned-iCEM MPC (B=4),Sampling MPC,87.92% (23.01k),88.33% (24.51k),—,—,—,0
+Anytime-UCB-BSP (B=4),Anytime Belief Plan,87.92% (28.12k),88.75% (24.50k),—,—,—,0
+Non-Learned Ada+Skip (B=4),Heuristic Adaptive,88.33% (20.27k),90.42% (20.33k),85.00% (23.97k),86.25% (19.57k),"8,102",0
+"AT-LAH-SBG-RL (Prior, B=4)",Delay-Aware RL,87.92% (4.61k),88.75% (5.24k),84.17% (5.37k),84.58% (5.20k),"3,102",0
+"CS-SMDP-RL (Phase-1, B=4)",Single-Layer Cert RL,—,88.33% (3.36k),83.75% (3.83k),85.83% (3.52k),"2,088",0*
+"RCS-SMDP-RL (Phase-2, B=4)",Per-Step Bi-Level RL,—,—,—,83.75% (6.48k),"1,867",0
+Phase-3 ERCS-RL (Old Engine),Event Bi-Level + PDO,—,—,84.58% (13.02k),86.25% (10.02k),"2,680",0
+"RT-ERCS-Rule (Ours, 0 Param)",Training-Free RT-ERCS,—,—,84.58% (3.97k),84.58% (2.93k),172,0
+"RT-ERCS-RL (Ours, 96.1K)",Parsimonious RT-ERCS,—,—,84.58% (3.79k),84.58% (2.60k),129 (-95.2%),0

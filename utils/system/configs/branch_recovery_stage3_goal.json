@@ -1,0 +1,22 @@
+{
+  "seed": 1943201,
+  "first_decision_tick": 6,
+  "max_approach_ticks": 75,
+  "programs": [
+    [4, 1.0, 0.0, -0.9],
+    [4, 0.55, 0.9, -0.9],
+    [4, -0.55, 0.9, -0.9],
+    [4, -0.15, -0.65, -0.9],
+    [4, -0.4, 0.0, -0.9]
+  ],
+  "delay_levels": [0, 50, 100, 150, 200, 250],
+  "train_per_topology": 12,
+  "audit_per_topology": 3,
+  "updates": 1300,
+  "batch_size": 48,
+  "width": 64,
+  "learning_rate": 0.001,
+  "branch_risk_temperature": 0.4,
+  "closure_bonus": 0.08,
+  "contact_cost": 2.0
+}

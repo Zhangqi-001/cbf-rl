@@ -1,0 +1,24 @@
+% Auto-generated IEEE Transactions Table V (Table5_Ablation_and_Mechanism_Attribution)
+\begin{table*}[t]
+\centering
+\caption{Equal-Engine Mechanism Attribution, RL Optimization Ablation, and Candidate Budget Scaling (0 Collisions Across All Variants)}
+\label{tab:ablation_attribution}
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{5.2pt}
+\begin{tabular}{lrcccccc}
+\toprule
+\textbf{Ablation Variant} & \textbf{Trainable Params} & \textbf{0.0-ULP Engine} & \textbf{VoC Gate} & \textbf{v6 Non-St SR (240)} & \textbf{v6 Mean Queries} & \textbf{v6 80ms Misses} & \textbf{54-Task Wall SR / Miss} \\
+\midrule
+Phase-3 ERCS-RL (Baseline) & 198,255 & No & No & 86.25\% (207/240) & 10,015.6 & 2,680 (5.96\%) & 79.63\% (43/54) / 851 \\
+RT-ERCS w/o Marginal-VoC Gate & 96,125 & Yes & No & 84.58\% (203/240) & 4,436.9 & 128 (0.28\%) & --- \\
+RT-ERCS Supervised Warm-Start & 96,125 & Yes & Yes & 84.58\% (203/240) & 2,890.9 & 158 (0.35\%) & --- \\
+RT-ERCS + SC-PDO Dual Critic & 133,710 & Yes & Yes & 83.75\% (201/240) & 2,044.2 & 87 (0.19\%) & 74.07\% (40/54) / 228 \\
+RT-ERCS-RL (Budget Cap B=1) & 96,125 & Yes & Yes & 84.58\% (203/240) & 1,138.4 & 134 (0.30\%) & 77.78\% (42/54) / 137 \\
+RT-ERCS-RL (Budget Cap B=2) & 96,125 & Yes & Yes & 84.58\% (203/240) & 1,240.5 & 134 (0.30\%) & 75.93\% (41/54) / 207 \\
+\textbf{RT-ERCS-Rule (Ours, B=4)} & \textbf{0} & \textbf{Yes} & \textbf{Yes} & \textbf{84.58\% (203/240)} & \textbf{2,926.5} & \textbf{172 (0.38\%)} & \textbf{83.33\% (45/54) / 175} \\
+\textbf{RT-ERCS-RL (Ours, Final B=4)} & \textbf{96,125} & \textbf{Yes} & \textbf{Yes} & \textbf{84.58\% (203/240)} & \textbf{2,599.1} & \textbf{129 (0.29\%)} & \textbf{79.63\% (43/54) / 143} \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{flushleft}\footnotesize \textit{Note:} Isolating each mechanism on identical unseen eval\_v6 layouts proves that the 0.0-ULP shared-slab engine accounts for -55.7\% query reduction (10,015.6 $\rightarrow$ 4,436.9), Marginal-VoC gating adds -34.0\% (4,436.9 $\rightarrow$ 2,926.5), and Parsimonious ST-AU-PPO provides an additional -11.2\% query and -25.0\% deadline-miss reduction over RT-ERCS-Rule (2,926.5 $\rightarrow$ 2,599.1; 172 $\rightarrow$ 129 misses).\end{flushleft}
+\end{table*}

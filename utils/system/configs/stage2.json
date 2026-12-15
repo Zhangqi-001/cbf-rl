@@ -1,0 +1,223 @@
+{
+  "project_id": "code194_occlusion_rl_cbf",
+  "version": "stage2_predictive_v1",
+  "dt": 0.1,
+  "sub_dt": 0.02,
+  "world": [
+    22.0,
+    16.0
+  ],
+  "vehicle_length": 1.4,
+  "vehicle_width": 0.8,
+  "vmax": 2.0,
+  "amin": -2.0,
+  "amax": 1.5,
+  "kmax": 0.65,
+  "a_rate": 6.0,
+  "k_rate": 1.5,
+  "safety_margin": 0.12,
+  "sensor_range": 10.0,
+  "scan_count": 32,
+  "target_radius": 0.22,
+  "target_grid": 0.8,
+  "target_max_turn_deg": 45.0,
+  "target_period_steps": 10,
+  "initial_cell_radius": 0.12,
+  "release_steps": 3,
+  "backup_horizon": 2.0,
+  "cbf_gamma": 0.3,
+  "forecast_times": [
+    0.2,
+    0.5,
+    0.8
+  ],
+  "max_steps": 350,
+  "goal_radius": 0.8,
+  "seed": 19403,
+  "train_steps": 200000,
+  "network": [
+    64,
+    64
+  ],
+  "batch_size": 128,
+  "buffer_size": 100000,
+  "learning_starts": 5000,
+  "learning_rate": 0.0003,
+  "train_freq": 4,
+  "gradient_steps": 1,
+  "eval_every": 25000,
+  "checkpoint_every": 50000,
+  "torch_threads": 2,
+  "device": "cpu",
+  "curriculum": "none; procedural layouts within declared family ranges",
+  "train_seed_range": [
+    100000,
+    9999999
+  ],
+  "development_seeds": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206
+  ],
+  "mechanism_seed_range": [
+    1000,
+    1023
+  ],
+  "heldout_seed_range": [
+    20000,
+    20023
+  ],
+  "latency_steps": 0,
+  "proximal_weight": 1.0,
+  "experiment_scope": "diagnostic_development_only_no_training",
+  "frozen_test_executed": false,
+  "cases": [
+    {
+      "id": "static_0",
+      "seed": 1200,
+      "category": "irregular_static",
+      "layout": 600
+    },
+    {
+      "id": "static_1",
+      "seed": 1206,
+      "category": "irregular_static",
+      "layout": 603
+    },
+    {
+      "id": "static_2",
+      "seed": 1212,
+      "category": "irregular_static",
+      "layout": 606
+    },
+    {
+      "id": "static_3",
+      "seed": 1218,
+      "category": "irregular_static",
+      "layout": 609
+    },
+    {
+      "id": "static_4",
+      "seed": 1224,
+      "category": "irregular_static",
+      "layout": 612
+    },
+    {
+      "id": "static_5",
+      "seed": 1230,
+      "category": "irregular_static",
+      "layout": 615
+    },
+    {
+      "id": "f1_610_empty",
+      "seed": 1220,
+      "layout": 610,
+      "category": "empty_occlusion"
+    },
+    {
+      "id": "f1_610_target",
+      "seed": 1221,
+      "layout": 610,
+      "category": "hidden_reveal"
+    },
+    {
+      "id": "f1_613_empty",
+      "seed": 1226,
+      "layout": 613,
+      "category": "empty_occlusion"
+    },
+    {
+      "id": "f1_613_target",
+      "seed": 1227,
+      "layout": 613,
+      "category": "hidden_reveal"
+    },
+    {
+      "id": "f1_616_empty",
+      "seed": 1232,
+      "layout": 616,
+      "category": "empty_occlusion"
+    },
+    {
+      "id": "f1_616_target",
+      "seed": 1233,
+      "layout": 616,
+      "category": "hidden_reveal"
+    },
+    {
+      "id": "f1_619_empty",
+      "seed": 1238,
+      "layout": 619,
+      "category": "empty_occlusion"
+    },
+    {
+      "id": "f1_619_target",
+      "seed": 1239,
+      "layout": 619,
+      "category": "hidden_reveal"
+    },
+    {
+      "id": "f1_622_empty",
+      "seed": 1244,
+      "layout": 622,
+      "category": "empty_occlusion"
+    },
+    {
+      "id": "f1_622_target",
+      "seed": 1245,
+      "layout": 622,
+      "category": "hidden_reveal"
+    },
+    {
+      "id": "f2_511_empty",
+      "seed": 1022,
+      "layout": 511,
+      "category": "narrow_empty_occlusion"
+    },
+    {
+      "id": "f2_511_target",
+      "seed": 1023,
+      "layout": 511,
+      "category": "narrow_hidden_reveal"
+    },
+    {
+      "id": "f2_614_empty",
+      "seed": 1228,
+      "layout": 614,
+      "category": "narrow_empty_occlusion"
+    },
+    {
+      "id": "f2_614_target",
+      "seed": 1229,
+      "layout": 614,
+      "category": "narrow_hidden_reveal"
+    },
+    {
+      "id": "f2_617_empty",
+      "seed": 1234,
+      "layout": 617,
+      "category": "narrow_empty_occlusion"
+    },
+    {
+      "id": "f2_617_target",
+      "seed": 1235,
+      "layout": 617,
+      "category": "narrow_hidden_reveal"
+    },
+    {
+      "id": "f2_620_empty",
+      "seed": 1240,
+      "layout": 620,
+      "category": "narrow_empty_occlusion"
+    },
+    {
+      "id": "f2_620_target",
+      "seed": 1241,
+      "layout": 620,
+      "category": "narrow_hidden_reveal"
+    }
+  ]
+}

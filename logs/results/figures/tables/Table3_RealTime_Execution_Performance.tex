@@ -1,0 +1,28 @@
+% Auto-generated IEEE Transactions Table III (Table3_RealTime_Execution_Performance)
+\begin{table*}[t]
+\centering
+\caption{Physical Wall-Clock Real-Time Execution Performance (--clock wall, 80.0 ms Asynchronous Executor Cutoff) Across 54 Paired Tasks}
+\label{tab:wallclock_performance}
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{5.2pt}
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{Controller (B)} & \textbf{eval\_v5 SR (36)} & \textbf{eval\_v6 SR (18)} & \textbf{54-Task SR} & \textbf{54-Task Misses} & \textbf{v6 Over-80ms \%} & \textbf{v6 Backup Mean/Max} & \textbf{v6 Chain Mean/P95} & \textbf{Collisions} \\
+\midrule
+Non-Learned Ada+Skip (B=4) & 77.78\% (28/36) & 77.78\% (14/18) & 77.78\% (42/54) & 1331 (859+472) & 11.21\% & 22.98 / 69.3 ms & 40.4 / 70.0 ms & 0 \\
+AT-LAH-SBG-RL (B=4) & 77.78\% (28/36) & 83.33\% (15/18) & 79.63\% (43/54) & 436 (281+155) & 3.67\% & 11.28 / 42.4 ms & 35.7 / 62.4 ms & 0 \\
+CS-SMDP-RL (B=4) & 77.78\% (28/36) & 77.78\% (14/18) & 77.78\% (42/54) & 519 (404+115) & 2.70\% & 11.02 / 46.0 ms & 35.1 / 63.1 ms & 0 \\
+RCS-SMDP-RL (B=4) & 75.00\% (27/36) & 88.89\% (16/18) & 79.63\% (43/54) & 720 (537+183) & 4.67\% & 17.27 / 64.7 ms & 37.6 / 75.0 ms & 0 \\
+Phase-3 ERCS-RL (B=1) & 83.33\% (30/36) & 83.33\% (15/18) & 83.33\% (45/54) & 524 (418+106) & 2.51\% & 8.03 / 30.4 ms & 34.1 / 61.1 ms & 0 \\
+Phase-3 ERCS-RL (B=2) & 80.56\% (29/36) & 83.33\% (15/18) & 81.48\% (44/54) & 880 (564+316) & 7.20\% & 15.22 / 65.1 ms & 38.1 / 72.4 ms & 0 \\
+Phase-3 ERCS-RL (B=4) & 75.00\% (27/36) & 88.89\% (16/18) & 79.63\% (43/54) & 851 (549+302) & 7.63\% & 20.74 / 94.3 ms & 39.5 / 81.9 ms & 0 \\
+RT-ERCS + SC-PDO (B=4) & 75.00\% (27/36) & 72.22\% (13/18) & 74.07\% (40/54) & 228 (203+25) & 0.57\% & 4.12 / 29.2 ms & 29.4 / 52.0 ms & 0 \\
+RT-ERCS-RL (B=1) & 77.78\% (28/36) & 77.78\% (14/18) & 77.78\% (42/54) & 137 (118+19) & 0.45\% & 1.22 / 12.6 ms & 27.8 / 46.4 ms & 0 \\
+RT-ERCS-RL (B=2) & 75.00\% (27/36) & 77.78\% (14/18) & 75.93\% (41/54) & 207 (190+17) & 0.40\% & 1.45 / 24.0 ms & 27.8 / 46.9 ms & 0 \\
+\textbf{RT-ERCS-Rule (Ours, B=4)} & \textbf{80.56\% (29/36)} & \textbf{88.89\% (16/18)} & \textbf{83.33\% (45/54)} & \textbf{175 (130+45)} & \textbf{1.15\%} & \textbf{3.96 / 37.4 ms} & \textbf{30.0 / 52.7 ms} & \textbf{0} \\
+\textbf{RT-ERCS-RL (Ours, B=4)} & \textbf{80.56\% (29/36)} & \textbf{77.78\% (14/18)} & \textbf{79.63\% (43/54)} & \textbf{143 (124+19)} & \textbf{0.45\%} & \textbf{3.99 / 32.7 ms} & \textbf{29.3 / 50.6 ms} & \textbf{0} \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{flushleft}\footnotesize \textit{Note:} Measured cleanly in isolated single-process wall-clock runs (w1\_paired\_wall\_clock\_80ms.json). RT-ERCS-Rule attains the highest 54-task wall-clock completion (83.33\%), whereas RT-ERCS-RL achieves the lowest 54-task deadline miss total among B=4 top-completion methods (143 vs. 175 misses; 19 vs. 45 on eval\_v6).\end{flushleft}
+\end{table*}

@@ -1,0 +1,6 @@
+{
+  "replay_background_ms": 60.0,
+  "lookahead_ticks": 80,
+  "retry_ticks": 8,
+  "maximum_plan_age_ticks": 65
+}

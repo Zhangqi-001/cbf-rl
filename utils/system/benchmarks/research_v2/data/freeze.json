@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "files": {
+    "development.json": "d82b802329c02452a4deff45521dfde432074b369c1a01bd63096e4982f98fee",
+    "test.json": "b73c881e4970d85401e5c942cf4e5de3806aff7bc96a6a2d217b49b91e91173a",
+    "test_simulator.json": "78654c281260387e3c08622ae981ac4f605682788d29a34e9bb871469d78fe1f",
+    "train.json": "2dd3ba9cd169188b5f2966b4ed1969a71597009707c249ff5f0c60694bf30888",
+    "train_simulator.json": "a8da28d6899ef27e799032090cd0f807a6f0394c2a6291aba7e8bb6756cff9f9"
+  },
+  "generators": {
+    "config.json": "726c2d8ed1373563c1e0ae6891803f39a76f8cc72fd5fa89c4b069cf5b60ad9e",
+    "generate.py": "ee4e9d26557566ab564024c66a939fe704c06264de29478f1770b2a3a60bddff",
+    "scenes.py": "6d194ffc828d9bd7bb7ea1b825ad9a7aa0870dd7d249a6cefebbfcc750b2713e",
+    "local_goal_v1.json": "3a02658b8b1dfe16c883a4acdb54c0c21873fbf324d7c638565b316320ba81c6",
+    "branch_recovery_v1_20261118.json": "46d43c3bcd84da85a65ce1529048188c4bbf9d574ac4f547a6c73ccd617fc327"
+  }
+}

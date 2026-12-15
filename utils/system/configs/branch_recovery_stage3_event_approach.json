@@ -1,0 +1,29 @@
+{
+  "event_approach": true,
+  "preserve_corridor_feedback": true,
+  "align_island_approach": true,
+  "seed": 1943201,
+  "first_decision_tick": 6,
+  "early_end_tick": 75,
+  "last_decision_tick": 87,
+  "max_approach_ticks": 120,
+  "pulse_ticks": 27,
+  "approach_end_offset": 1.4,
+  "early_programs": [
+    [5, 1.0, 0.0, -0.9],
+    [5, -0.55, 0.9, -0.9],
+    [5, -0.15, -0.65, -0.9]
+  ],
+  "programs": [
+    [4, 1.0, 0.0, -0.9],
+    [4, 0.35, -0.25, -0.9]
+  ],
+  "train_per_topology": 12,
+  "audit_per_topology": 3,
+  "delay_levels": [0, 50, 100, 150, 200, 250],
+  "updates": 1200,
+  "batch_size": 48,
+  "width": 64,
+  "contact_cost": 2.0,
+  "learning_rate": 0.001
+}

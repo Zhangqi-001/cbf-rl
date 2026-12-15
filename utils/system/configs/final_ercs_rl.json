@@ -1,0 +1,133 @@
+{
+  "framework_id": "RT-ERCS",
+  "full_name": "Real-Time Event-Recoverable Certificate-Aware Safety and Anytime Multi-Modal Motion Planning Framework",
+  "version": "1.1.0-final-dual-arm-frozen",
+  "freeze_timestamp": "2026-12-08T22:05:00+08:00",
+  "official_retained_variants": {
+    "learned_compute_regularized_arm": "rt_ercs_rl_k4",
+    "nonlearned_equal_engine_rule_arm": "rt_ercs_simple_rule_k4",
+    "selection_guidance": "Co-retain both variants on identical lossless RT-ERCS + LSRT infrastructure: use rt_ercs_rl_k4 for stricter 80.0 ms tail-miss and query-budget efficiency; use rt_ercs_simple_rule_k4 for zero-training deployment and slightly more aggressive multi-mode retry on slack-permissive hardware."
+  },
+  "locked_default_arm": "rt_ercs_rl_k4",
+  "companion_nonlearned_arm": "rt_ercs_simple_rule_k4",
+  "contribution_hierarchy": {
+    "primary_pillar_1_safety_theory": "LSRT Event-Triggered Recoverable Dual-Layer Safety Certificate & Zero-Query Self-Recoverable Surge Bound (Proposition 2.1 & Theorem 2')",
+    "primary_pillar_2_realtime_planning": "Complementary 4-Mode Trajectory Priors, Marginal-VoC Long-Horizon Gate & 0.0-ULP Lossless Shared-Slab Incremental Interruptible Certification Engine (Proposition 1.1 & Theorem 1)",
+    "secondary_pillar_3_meta_regularizer": "Parsimonious Fixed-Penalty Asynchronous Certificate-Aware SMDP Policy Gradient (ST-AU-PPO, Theorem 3' & Proposition 3.3')"
+  },
+  "checkpoints": {
+    "rl_policy_path": "reports/PI_ERCS_FINAL/models/rt_ercs_rl.pt",
+    "rl_policy_sha256": "b7c23eb1d77bdc824531218c3b87528e01cb980241872b4ccc7d270570eaca51",
+    "sup_anchor_path": "reports/PI_ADAPTIVE_BACKUP_RL/models/lah_sbg_sup.pt",
+    "sup_anchor_sha256": "9fac451a570ae73eaae31bf0a5f2c5e58af9e12835b314cbe37621aba4c5c1ee",
+    "ablation_sc_pdo_path": "reports/PI_ERCS_FINAL/models/rt_ercs_sc_pdo_rl.pt",
+    "ablation_sc_pdo_sha256": "50c79ef2f1bb5b57597c852b3a05ffaabf6361d72cb206fa2ac9e9340dccb690",
+    "ablation_warm_start_path": "reports/PI_ERCS_FINAL/models/rt_ercs_init.pt",
+    "ablation_warm_start_sha256": "0e4e5b067d2283e9ca2af578b0d9e6e40f5b0112f14bc6e46fdbbe05a69e4531"
+  },
+  "architecture_parsimony": {
+    "rt_ercs_rl_trainable_parameters": 96125,
+    "rt_ercs_rule_trainable_parameters": 0,
+    "sc_pdo_ablation_trainable_parameters": 133710,
+    "phase3_ercs_trainable_parameters": 198255,
+    "parameter_reduction_vs_phase3_pct": 51.51,
+    "context_dim": 14,
+    "num_complementary_modes": 4,
+    "deleted_non_contributing_modules": [
+      "EventSlackDualState (6 primal-dual slack multipliers)",
+      "dual_halt_mod (dual-conditioned halt logit network)",
+      "cost_critic (second SMDP constraint cost value network)",
+      "cert_context[14:16] (non-stationary dual multiplier inputs)",
+      "duplicate unfrozen self.base trunk (unified into single frozen sup_anchor)"
+    ],
+    "fixed_penalty_weights": {
+      "w_query": 0.055,
+      "w_overrun": 0.55,
+      "q_ref_norm": 3600.0
+    }
+  },
+  "realtime_certification_engine": {
+    "module": "src/branch_recovery/ercs_realtime_engine.py",
+    "shield_module": "src/branch_recovery/final_ercs_shield.py",
+    "policy_module": "src/branch_recovery/final_ercs_policy.py",
+    "lossless_verification": {
+      "tested_candidates": 768,
+      "max_adjusted_margin_error_m": 0.0,
+      "max_pack_margin_error_m": 0.0,
+      "max_kinematic_rollout_error_m": 6.04e-14,
+      "certification_decision_mismatches": 0
+    },
+    "shared_slab_steps": 15,
+    "support_lru_capacity": 48,
+    "long_mode_horizon_threshold_steps": 80,
+    "marginal_voc_active_tube_gate": true,
+    "cand_wall_guard_ms": 1.5,
+    "long_mode_wall_guard_ms": 3.5,
+    "slab_wall_guard_ms": 0.8,
+    "post_solve_wall_guard_ms": 7.8
+  },
+  "protocol_parameters": {
+    "k_budget": 4,
+    "deterministic": true,
+    "dt_physical_ms": 100.0,
+    "executor_budget_ms": 80.0,
+    "backup_dwell_steps": 10,
+    "min_adaptive_horizon_steps": 46,
+    "max_braking_cut_steps": 72,
+    "max_consecutive_stationary_skips": 3,
+    "lsrt_contingency_rungs_steps": [
+      1,
+      3,
+      5,
+      7
+    ]
+  },
+  "benchmark_integrity": {
+    "sealed_independent_test_sha256": "b73c881e4970d85401e5c942cf4e5de3806aff7bc96a6a2d217b49b91e91173a",
+    "unseen_eval_v6_manifest_path": "reports/PI_ERCS_FINAL/benchmarks/eval_v6.json",
+    "unseen_eval_v6_sha256": "070c1d75c7f6d773675562c0b9a90fa4475d1b68fa3116d822f838ec357aa9a4",
+    "unseen_eval_v6_simulator_sha256": "fa83f058477567db88cd98a6bd4db06f6fcd38d8640b2d8197a52f7951a1e574",
+    "zero_eval_v4_v5_v6_tuning": true
+  },
+  "verified_final_metrics": {
+    "rt_ercs_rl_k4": {
+      "train_val_288_sr_pct": 84.38,
+      "eval_v5_wall_36_sr_pct": 80.56,
+      "eval_v5_wall_36_p95_ms": 55.72,
+      "eval_v5_wall_36_misses": 124,
+      "eval_v6_wall_18_sr_pct": 77.78,
+      "eval_v6_wall_18_p95_ms": 50.59,
+      "eval_v6_wall_18_misses": 19,
+      "combined_54_wall_sr_pct": 79.63,
+      "combined_54_wall_misses": 143,
+      "miss_reduction_vs_phase3_b4_pct": 83.2,
+      "eval_v6_nominal_240_sr_pct": 84.58,
+      "eval_v6_nominal_240_queries": 3788.4,
+      "eval_v6_full_nonstat_240_sr_pct": 84.58,
+      "eval_v6_full_nonstat_240_queries": 2599.1,
+      "eval_v6_full_nonstat_240_misses": 129,
+      "eval_v6_surge_burst_80_sr_pct": 85.0,
+      "eval_v6_surge_burst_80_queries": 4213.2,
+      "eval_v6_surge_burst_80_tier2_splices": 75,
+      "collisions_across_all_valid_suites": 0
+    },
+    "rt_ercs_simple_rule_k4": {
+      "train_val_288_sr_pct": 84.38,
+      "eval_v5_wall_36_sr_pct": 80.56,
+      "eval_v5_wall_36_p95_ms": 56.35,
+      "eval_v5_wall_36_misses": 130,
+      "eval_v6_wall_18_sr_pct": 88.89,
+      "eval_v6_wall_18_p95_ms": 52.72,
+      "eval_v6_wall_18_misses": 45,
+      "combined_54_wall_sr_pct": 83.33,
+      "combined_54_wall_misses": 175,
+      "miss_reduction_vs_phase3_b4_pct": 79.4,
+      "eval_v6_nominal_240_sr_pct": 84.58,
+      "eval_v6_nominal_240_queries": 3971.9,
+      "eval_v6_full_nonstat_240_sr_pct": 84.58,
+      "eval_v6_full_nonstat_240_queries": 2926.5,
+      "eval_v6_full_nonstat_240_misses": 172,
+      "collisions_across_all_valid_suites": 0
+    }
+  }
+}

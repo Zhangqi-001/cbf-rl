@@ -1,0 +1,28 @@
+% Auto-generated IEEE Transactions Table I (Table1_Experimental_Settings)
+\begin{table*}[t]
+\centering
+\caption{Cyber-Physical Simulator Parameters, Safety-Shield Specifications, Dual Controller Configurations, and Benchmark Suites}
+\label{tab:experimental_settings}
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{5.2pt}
+\begin{tabular}{llcl}
+\toprule
+\textbf{Subsystem / Category} & \textbf{Parameter / Specification} & \textbf{Symbol} & \textbf{Setting / Value} \\
+\midrule
+Plant \& Kinematics & Control sampling period \& async admission deadline & $\Delta$t, $\tau$\_exec & 100.0 ms, 80.0 ms (hard integer-tick cutoff) \\
+Plant \& Kinematics & Kinematic bicycle wheelbase, speed \& accel bounds & L, v, a & L = 0.72 m, v in [0, 3.2] m/s, a in [-3.0, 2.2] m/s$^2$ \\
+Occlusion \& Belief & 2D ray-cast LiDAR FOV \& occlusion graph discretization & R\_fov, g\_grid & 11.5 m range, g\_grid = 0.35 m directed reachability graph \\
+Occlusion \& Belief & Non-stationary disturbances (delay, burst, dropout, surge) & $\xi$\_t & Delay jitter $\pm$50 ms, CPU load bursts, frame dropouts, 1-hop surges \\
+LSRT Safety Shield & Tier-1 nominal horizon range \& staggered braking rungs & H\_nom, K\_b & H\_nom in [46, 100] ticks (4.6--10.0 s), K\_b = {1, 3, 5, 7} \\
+LSRT Safety Shield & Prop. 2.1 zero-query self-recoverable skip threshold & |B\_t|, m\_dyn & |B\_t| = 0 or (H\_nom = 46 and m\_dyn $\ge$ $\sqrt{2}$$\cdot$g\_grid) \\
+0.0-ULP Slab Engine & Shared temporal slab width \& LRU graph reachability cache & W\_slab, C\_lru & 15 ticks / cKDTree ($\le$7 vs 96 trees), 48-entry dense LRU \\
+0.0-ULP Slab Engine & Complementary modes, interrupt guard \& VoC slack threshold & M, $\tau$\_guard & 4 modes (Sprint/Outer/Pacing/Peek), <0.8 ms guard, 3.5 ms VoC gate \\
+\textbf{Dual Configurations} & \textbf{Config A: RT-ERCS-RL (Parsimonious ST-AU-PPO)} & \textbf{$\theta$\_RL} & \textbf{96,125 trainable params (14-D cert ctx, single critic, -51.5\% vs P3)} \\
+\textbf{Dual Configurations} & \textbf{Config B: RT-ERCS-Rule (Training-Free Equal-Engine Rule)} & \textbf{$\theta$\_Rule} & \textbf{0 trainable params (event-waking slack-threshold state machine)} \\
+Evaluation Suites & Fixed-clock suites (sealed test\_240, eval\_v3..eval\_v6) & --clock fixed & 240 tasks/regime (eval\_v6 unseen: 720 runs across 3 regimes) \\
+Evaluation Suites & Paired physical wall-clock real-time suite (54 tasks) & --clock wall & eval\_v5 (36 tasks) + unseen eval\_v6 (18 tasks), isolated process \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{flushleft}\footnotesize \textit{Note:} All 48,048 verified valid evaluation rows across final tables and figures enforce identical physical collision geometry and the 80.0 ms asynchronous admission cutoff.\end{flushleft}
+\end{table*}
